@@ -124,7 +124,7 @@ index.html
 
 ## 👤 লেখক
 
-<p align="center"><a href="https://www.linkedin.com/in/subirbiswasbd"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://www.instagram.com/subirbiswasbd"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="34" alt="Instagram"></a>&nbsp;&nbsp;<a href="https://www.tiktok.com/@subirbiswasbd"><img src="https://cdn.simpleicons.org/tiktok/000000" width="34" alt="TikTok"></a>&nbsp;&nbsp;<a href="https://x.com/subirbiswasbd"><img src="https://cdn.simpleicons.org/x/000000" width="34" alt="X"></a>&nbsp;&nbsp;<a href="https://linktr.ee/subirbiswasbd"><img src="https://cdn.simpleicons.org/linktree/43E660" width="34" alt="Linktree"></a></p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Subir_Biswas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subirbiswasbd) [![Instagram](https://img.shields.io/badge/Instagram-subirbiswasbd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/subirbiswasbd) [![TikTok](https://img.shields.io/badge/TikTok-subirbiswasbd-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subirbiswasbd) [![X](https://img.shields.io/badge/X-subirbiswasbd-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/subirbiswasbd) [![Linktree](https://img.shields.io/badge/Linktree-subirbiswasbd-43E660?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/subirbiswasbd)
 
 ### সুবীর বিশ্বাস
 
