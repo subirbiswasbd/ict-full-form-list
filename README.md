@@ -7,9 +7,9 @@
 [![🌐 Live Website](https://img.shields.io/badge/🌐_Live_Website-খুলে_দেখো-0b2a5b?style=for-the-badge)](https://subirbiswasbd.github.io/ict-full-form-list/)
 [![📝 MCQ পরীক্ষা](https://img.shields.io/badge/📝_MCQ_পরীক্ষা-১–১০০_প্রশ্ন-f5a623?style=for-the-badge)](https://subirbiswasbd.github.io/ict-full-form-list/)
 
-![মোট টার্ম](https://img.shields.io/badge/📚_মোট_টার্ম-১,১৫১-1e88e5?style=flat-square)
-![গুরুত্বপূর্ণ](https://img.shields.io/badge/⭐_বারবার_আসে-৪৫২-f5a623?style=flat-square)
-![ক্যাটাগরি](https://img.shields.io/badge/🗂️_ক্যাটাগরি-১৩-43a047?style=flat-square)
+![মোট টার্ম](https://img.shields.io/badge/📚_মোট_টার্ম-১,৫৫৮-1e88e5?style=flat-square)
+![গুরুত্বপূর্ণ](https://img.shields.io/badge/⭐_বারবার_আসে-৫২৩-f5a623?style=flat-square)
+![ক্যাটাগরি](https://img.shields.io/badge/🗂️_ক্যাটাগরি-১৪-43a047?style=flat-square)
 ![HTML5](https://img.shields.io/badge/HTML5-Single_File-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Responsive](https://img.shields.io/badge/Design-Responsive-0f766e?style=flat-square)
@@ -26,7 +26,7 @@
 | 📱 | **রেসপন্সিভ** | ফোন, ট্যাবলেট ও কম্পিউটারে একই রকম পরিষ্কার দেখায় |
 | 🔍 | **সার্চ** | যেকোনো টার্ম লিখলেই সঙ্গে সঙ্গে পাওয়া যায় |
 | 🎓 | **পরীক্ষাভিত্তিক Section** | HSC ICT, BCS, ব্যাংক, প্রাইমারি শিক্ষক, পল্লী বিদ্যুৎ, NTRCA, সরকারি চাকরি — বাটনে চাপ দিলেই সেই পরীক্ষার টার্ম |
-| ⭐ | **গুরুত্বপূর্ণ টার্ম** | পরীক্ষায় বারবার আসে এমন ৪৫২টি আলাদা করে চিহ্নিত |
+| ⭐ | **গুরুত্বপূর্ণ টার্ম** | পরীক্ষায় বারবার আসে এমন ৫২৩টি আলাদা করে চিহ্নিত |
 | 🙈 | **অনুশীলন মোড** | উত্তর ঢাকা থাকবে, কার্ডে চাপ দিলেই উত্তর দেখা যাবে |
 | 📝 | **MCQ পরীক্ষা** | ১–১০০টি প্রশ্ন, প্রতি প্রশ্নে ১ মিনিট, উত্তর বদলে শেষে একবারে সাবমিট |
 | 📊 | **স্কোর ও রিভিউ** | সাবমিটের পর স্কোর আর ঠিক-ভুলের রিভিউ |
@@ -39,10 +39,10 @@
 
 | | বিষয় |
 | --- | --- |
-| 📚 | ১,১৫১টি ICT পূর্ণরূপ, বাংলা অর্থসহ |
-| 🗂️ | ১৩টি ক্যাটাগরিতে সাজানো |
+| 📚 | ১,৫৫৮টি ICT পূর্ণরূপ, বাংলা অর্থসহ |
+| 🗂️ | ১৪টি ক্যাটাগরিতে সাজানো |
 | 🎓 | HSC ICT (বোর্ড পরীক্ষা) — আলাদা section |
-| ⭐ | ৪৫২টি বারবার-আসা গুরুত্বপূর্ণ টার্ম |
+| ⭐ | ৫২৩টি বারবার-আসা গুরুত্বপূর্ণ টার্ম |
 | 📝 | MCQ পরীক্ষা — সব টার্ম, শুধু HSC ICT, অথবা ⭐ গুরুত্বপূর্ণগুলো থেকে |
 
 প্রতিটি টার্মের সাথে বাংলা অর্থ দেওয়া আছে। একই সংক্ষেপের ভিন্ন প্রসঙ্গে ভিন্ন অর্থ থাকলে ক্যাটাগরি দেখে বুঝে নেওয়া যাবে।
@@ -70,7 +70,7 @@ Search করে টার্ম খুঁজুন, section বাটনে চ
 ```
 index.html
    │
-   ├─► HTML, CSS, JavaScript ও ১,১৫১টি টার্মের ডেটা, সব এক ফাইলের ভেতরে
+   ├─► HTML, CSS, JavaScript ও ১,৫৫৮টি টার্মের ডেটা, সব এক ফাইলের ভেতরে
    │
    ├─► GitHub Pages-এ প্রকাশিত ─► সরাসরি ওয়েবসাইট হিসেবে চলে
    │
