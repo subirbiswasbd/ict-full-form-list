@@ -124,7 +124,7 @@ index.html
 
 ## 👤 লেখক
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Subir_Biswas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subirbiswasbd) [![Instagram](https://img.shields.io/badge/Instagram-subirbiswasbd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/subirbiswasbd) [![TikTok](https://img.shields.io/badge/TikTok-subirbiswasbd-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subirbiswasbd) [![X](https://img.shields.io/badge/X-subirbiswasbd-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/subirbiswasbd) [![Linktree](https://img.shields.io/badge/Linktree-subirbiswasbd-43E660?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/subirbiswasbd)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Subir_Biswas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subirbiswasbd) [![Instagram](https://img.shields.io/badge/Instagram-subirbiswasbd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/subirbiswasbd) [![TikTok](https://img.shields.io/badge/TikTok-subirbiswasbd-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subirbiswasbd) [![X](https://img.shields.io/badge/X-subirbiswasbd-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/subirbiswasbd) [![Email](https://img.shields.io/badge/Email-ইমেইল_করো-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subirbiswasofficial@gmail.com) [![Linktree](https://img.shields.io/badge/Linktree-subirbiswasbd-43E660?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/subirbiswasbd)
 
 ### সুবীর বিশ্বাস
 
