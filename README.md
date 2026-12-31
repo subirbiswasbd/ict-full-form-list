@@ -1,11 +1,16 @@
 # 📘 ICT Full Form List: বাংলায় সহজ
 
+![ICT Full Form List — Subir Biswas](assets/banner.png)
+
 **ICT-র দরকারি পূর্ণরূপ, সহজ বাংলায় সাজানো।** SSC, HSC, অনার্স, BCS, ব্যাংক, প্রাইমারি শিক্ষক, পল্লী বিদ্যুৎ, NTRCA ও সরকারি চাকরির পরীক্ষার জন্য।
 
 ওয়েবসাইটে সরাসরি পড়া ও MCQ পরীক্ষা দেওয়া যায়, মোবাইল আর কম্পিউটার দুটোতেই।
 
 [![🌐 Live Website](https://img.shields.io/badge/🌐_Live_Website-খুলে_দেখো-0b2a5b?style=for-the-badge)](https://subirbiswasbd.github.io/ict-full-form-list/)
 
+
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Subir_Biswas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subirbiswasbd) [![Instagram](https://img.shields.io/badge/Instagram-subirbiswasbd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/subirbiswasbd) [![TikTok](https://img.shields.io/badge/TikTok-subirbiswasbd-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subirbiswasbd) [![X](https://img.shields.io/badge/X-subirbiswasbd-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/subirbiswasbd) [![Linktree](https://img.shields.io/badge/Linktree-subirbiswasbd-43E660?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/subirbiswasbd)
 
 ✨ বৈশিষ্ট্য · 📚 বিষয়বস্তু · 🚀 দ্রুত শুরু · 🧠 কীভাবে কাজ করে · 🎓 শিক্ষা · 👤 লেখক
 
@@ -176,3 +181,6 @@ index.html
 ## 🔎 Tags / Keywords
 
 ICT Full Form List, ICT পূর্ণরূপ, SSC ICT, HSC ICT, Honours ICT, BCS ICT, Bank Job ICT, Primary ICT, NTRCA ICT, Palli Bidyut ICT, Government Job ICT, MCQ Quiz, ICT PDF, বাংলা অর্থসহ ICT, Subir Biswas, সুবীর বিশ্বাস, SUBIRBISWASBD, Subir Biswas BD, Subir Biswas Gopalganj, Subir Biswas Ulpur, সুবীর বিশ্বাস গোপালগঞ্জ, সুবীর বিশ্বাস উলপুর, Gopalganj, Ulpur, Bangladesh Education
+
+
+ICT full form Bangla, ICT পূর্ণরূপ, SSC ICT, HSC ICT, Honours ICT, BCS ICT, bank job ICT, primary teacher ICT, NTRCA ICT, Palli Bidyut ICT, government job ICT, MCQ quiz, ICT PDF, Subir Biswas, সুবীর বিশ্বাস, SUBIRBISWASBD, Subir Biswas BD, Subir Biswas Gopalganj, Subir Biswas Ulpur, সুবীর বিশ্বাস গোপালগঞ্জ, সুবীর বিশ্বাস উলপুর, Gopalganj, Ulpur, Bangladesh education.
