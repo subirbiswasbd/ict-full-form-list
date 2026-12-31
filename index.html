@@ -2893,7 +2893,11 @@ function applyExam(key){
   ensureResultsVisible();
 }
 var BN_DIGITS = {"0":"০","1":"১","2":"২","3":"৩","4":"৪","5":"৫","6":"৬","7":"৭","8":"৮","9":"৯"};
-function bnNum(n){ return String(n).replace(/[0-9]/g, function(d){ return BN_DIGITS[d]; }); }
+function bnNum(n){
+  var s = String(n);
+  if(/^\d{4,}$/.test(s)) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ","); /* 1558 → ১,৫৫৮ */
+  return s.replace(/[0-9]/g, function(d){ return BN_DIGITS[d]; });
+}
 function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 
 function filtered(){
@@ -3096,14 +3100,10 @@ function quizPool(cat){
   if(CATS[cat]) return {pool:DATA.filter(function(d){ return d.cat === cat; }), label:CATS[cat]};
   return {pool:DATA.filter(function(d){ return d.star; }), label:"⭐ গুরুত্বপূর্ণ টার্ম"};
 }
-/* একই সংক্ষেপ একবারই গুনবে — পরীক্ষায় যতগুলো প্রশ্ন সত্যিই হতে পারবে */
+/* মোট টার্মের সংখ্যাই দেখাবে — একই সংক্ষেপের আলাদা অর্থও আলাদা টার্ম
+   (যেমন সব টার্ম ১,৫৫৮টি, ⭐ গুরুত্বপূর্ণ ৫২৩টি) */
 function quizPoolSize(cat){
-  var seen = {}, n = 0;
-  quizPool(cat).pool.forEach(function(d){
-    var k = d.abbr.toLowerCase();
-    if(!seen[k]){ seen[k] = 1; n++; }
-  });
-  return n;
+  return quizPool(cat).pool.length;
 }
 /* পরীক্ষার তালিকা: ⭐ গুরুত্বপূর্ণ + সব টার্ম + ক্লাস/স্তর (১ম–১২শ, SSC, HSC, অনার্স) + ক্যাটাগরি */
 function populateQCat(){
