@@ -169,3 +169,13 @@ index.html
 - ব্যক্তিগতভাবে পড়া ও শেখার জন্য ব্যবহারে কোনো বাধা নেই।
 
 বাংলায় তৈরি, বাঙালির জন্য ❤️
+
+---
+
+<div align="center">
+
+**SUBIR BISWAS · SUBIRBISWASBD · সুবীর বিশ্বাস**
+
+`ict-full-form-list` · `subir-biswas` · `subirbiswasbd` · `subir-biswas-bd` · `gopalganj` · `hsc-ict` · `bcs` · `bank-exam` · `primary-teacher` · `palli-bidyut` · `ntrca` · `govt-job` · `portfolio` · `blogger`
+
+</div>
