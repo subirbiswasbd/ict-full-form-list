@@ -5,15 +5,7 @@
 ওয়েবসাইটে সরাসরি পড়া ও MCQ পরীক্ষা দেওয়া যায়, মোবাইল আর কম্পিউটার দুটোতেই।
 
 [![🌐 Live Website](https://img.shields.io/badge/🌐_Live_Website-খুলে_দেখো-0b2a5b?style=for-the-badge)](https://subirbiswasbd.github.io/ict-full-form-list/)
-[![📝 MCQ পরীক্ষা](https://img.shields.io/badge/📝_MCQ_পরীক্ষা-১–১০০_প্রশ্ন-f5a623?style=for-the-badge)](https://subirbiswasbd.github.io/ict-full-form-list/)
 
-![মোট টার্ম](https://img.shields.io/badge/📚_মোট_টার্ম-১,৫৫৮-1e88e5?style=flat-square)
-![গুরুত্বপূর্ণ](https://img.shields.io/badge/⭐_বারবার_আসে-৫২৩-f5a623?style=flat-square)
-![ক্যাটাগরি](https://img.shields.io/badge/🗂️_ক্যাটাগরি-১৪-43a047?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-Single_File-E34F26?style=flat-square&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Responsive](https://img.shields.io/badge/Design-Responsive-0f766e?style=flat-square)
-![ভাষা](https://img.shields.io/badge/ভাষা-বাংলা-006A4E?style=flat-square)
 
 ✨ বৈশিষ্ট্য · 📚 বিষয়বস্তু · 🚀 দ্রুত শুরু · 🧠 কীভাবে কাজ করে · 🎓 শিক্ষা · 👤 লেখক
 
