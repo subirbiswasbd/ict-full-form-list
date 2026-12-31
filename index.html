@@ -305,6 +305,7 @@ body.practice .card{cursor:pointer}
 .qnote{color:var(--muted);font-size:13.5px;margin-top:12px;line-height:1.6}
 .req{color:var(--red)}
 .qerr{color:var(--red);font-weight:700;font-size:15px;margin:12px 0 0;line-height:1.55}
+.qprivacy{color:var(--muted);font-size:13px;margin:12px 2px 0;line-height:1.55}
 .qsetup input.bad,.qsetup select.bad{border-color:var(--red);background:#fdecea}
 @media (prefers-color-scheme:dark){.qsetup input.bad,.qsetup select.bad{background:#3a1712}}
 
@@ -447,7 +448,7 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
   <section class="how">
     <div><span class="ic">⭐</span><b>আগে তারা-চিহ্নিতগুলো পড়ো</b><p>⭐ দেওয়া টার্মগুলো BCS, ব্যাংক, প্রাইমারি ও পল্লী বিদ্যুতের পরীক্ষায় সবচেয়ে বেশি আসে। সময় কম থাকলে শুধু এগুলোই শেষ করো।</p></div>
     <div><span class="ic">🙈</span><b>অনুশীলন মোডে নিজেকে যাচাই করো</b><p>অনুশীলন মোড চালু করলে উত্তর ঢাকা থাকবে। মনে মনে বলো, তারপর কার্ডে চাপ দিলেই উত্তর দেখা যাবে।</p></div>
-    <div><span class="ic">📝</span><b>MCQ পরীক্ষা দাও</b><p>১টি থেকে সর্বোচ্চ ১০০টি পর্যন্ত যেকোনো সংখ্যার প্রশ্ন বেছে নাও (১, ২, ৩, ৪ … ১০০) — সব টার্ম, শুধু HSC ICT, নাকি ⭐ গুরুত্বপূর্ণগুলো থেকে। প্রতি প্রশ্নে ১ মিনিট করে সময় থাকবে; উত্তর বেছে-বদলে শেষে একবারে সাবমিট করলে স্কোর ও ঠিক-ভুল রিভিউসহ দেখতে পাবে।</p></div>
+    <div><span class="ic">📝</span><b>MCQ পরীক্ষা দাও</b><p>১টি থেকে সর্বোচ্চ ১০০টি পর্যন্ত যেকোনো সংখ্যার প্রশ্ন বেছে নাও (১, ২, ৩, ৪ … ১০০) — ⭐ গুরুত্বপূর্ণগুলো, সব টার্ম, HSC ICT, নাকি পেজের যেকোনো ক্যাটাগরি (হার্ডওয়্যার, ব্যাংক, মোবাইল, সাইবার নিরাপত্তা…) থেকে আলাদা করে। প্রতি প্রশ্নে ১ মিনিট করে সময় থাকবে; উত্তর বেছে-বদলে শেষে একবারে সাবমিট করলে স্কোর ও ঠিক-ভুল রিভিউসহ দেখতে পাবে।</p></div>
   </section>
 
   <section class="quiz" id="quiz" aria-live="polite">
@@ -468,11 +469,26 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
           <small class="qhelp" id="qTimerHelp">১০টি প্রশ্নে সময় ১০ মিনিট (প্রতি প্রশ্নে ১ মিনিট)।</small>
         </label>
         <label>কোন ক্যাটাগরি থেকে?
-          <select id="qCat">
+          <select id="qCat" aria-label="কোন ক্যাটাগরি থেকে পরীক্ষা দেবে?">
             <option value="star" selected>⭐ গুরুত্বপূর্ণ টার্ম</option>
-            <option value="hsc">🎓 HSC ICT</option>
             <option value="all">সব টার্ম</option>
+            <optgroup label="ক্যাটাগরি অনুযায়ী আলাদা পরীক্ষা">
+              <option value="hsc">🎓 HSC ICT (বোর্ড পরীক্ষা)</option>
+              <option value="basic">মূল ICT</option>
+              <option value="hw">হার্ডওয়্যার</option>
+              <option value="sw">সফটওয়্যার ও প্রোগ্রামিং</option>
+              <option value="net">ইন্টারনেট ও নেটওয়ার্ক</option>
+              <option value="mob">মোবাইল ও টেলিকম</option>
+              <option value="data">ডেটা, ফাইল ও একক</option>
+              <option value="sec">সাইবার নিরাপত্তা</option>
+              <option value="ai">AI ও আধুনিক প্রযুক্তি</option>
+              <option value="bank">ব্যাংক ও অর্থনীতি</option>
+              <option value="gov">বাংলাদেশ ও সরকারি প্রতিষ্ঠান</option>
+              <option value="power">বিদ্যুৎ ও পল্লী বিদ্যুৎ</option>
+              <option value="gen">সাধারণ জ্ঞান (চাকরি)</option>
+            </optgroup>
           </select>
+          <small class="qhelp" id="qCatHelp"></small>
         </label>
         <label>তোমার নাম <span class="req">*</span>
           <input id="qName" type="text" placeholder="তোমার নাম লেখো" autocomplete="name" required>
@@ -568,6 +584,7 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
         </label>
       </div>
       <p class="qerr" id="qErr" role="alert" style="display:none"></p>
+      <p class="qprivacy">ℹ️ ফলাফলের সঙ্গে তোমার ডিভাইস ও অবস্থানের তথ্য সংরক্ষণ করা হয়।</p>
       <button class="tbtn primary qstart" id="qStart">▶️ পরীক্ষা শুরু করো</button>
     </div>
 
@@ -584,6 +601,8 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
       <button class="tbtn" id="qPrev" style="display:none">← আগের প্রশ্ন</button>
       <button class="tbtn primary" id="qNext" style="display:none">পরের প্রশ্ন →</button>
       <button class="tbtn primary" id="qSubmit" style="display:none">✅ সাবমিট করো</button>
+      <button class="tbtn primary" id="qRetryWrong" style="display:none">🔁 ভুলগুলো আবার দাও</button>
+      <button class="tbtn" id="qShare" style="display:none">📤 ফলাফল শেয়ার করো</button>
       <button class="tbtn primary" id="qRestart" style="display:none">🔁 আবার পরীক্ষা দাও</button>
       <button class="tbtn" id="qSettings" style="display:none">⚙️ সেটিং বদলাও</button>
       <button class="tbtn" id="qClose">বন্ধ করো</button>
@@ -2368,6 +2387,57 @@ function updateTimerHelp(){
   var count = Math.min(100, Math.max(1, parseInt(qEl("qCount").value, 10) || 10));
   help.textContent = bnNum(count) + "টি প্রশ্নে সময় " + bnNum(count) +
     " মিনিট (প্রতি প্রশ্নে ১ মিনিট)। ১ থেকে ১০০ পর্যন্ত যেকোনো সংখ্যা বেছে নিতে পারবে।";
+  updateQCatHelp();
+}
+/* কোন ক্যাটাগরি থেকে প্রশ্ন আসবে — পেজের সব ক্যাটাগরিই এখানে আছে */
+function quizPool(cat){
+  if(cat === "all") return {pool:DATA.slice(), label:"সব টার্ম"};
+  if(cat === "hsc") return {pool:DATA.filter(isHSC), label:"🎓 HSC ICT"};
+  if(CATS[cat]) return {pool:DATA.filter(function(d){ return d.cat === cat; }), label:CATS[cat]};
+  return {pool:DATA.filter(function(d){ return d.star; }), label:"⭐ গুরুত্বপূর্ণ টার্ম"};
+}
+/* একই সংক্ষেপ একবারই গুনবে — পরীক্ষায় যতগুলো প্রশ্ন সত্যিই হতে পারবে */
+function quizPoolSize(cat){
+  var seen = {}, n = 0;
+  quizPool(cat).pool.forEach(function(d){
+    var k = d.abbr.toLowerCase();
+    if(!seen[k]){ seen[k] = 1; n++; }
+  });
+  return n;
+}
+/* ক্যাটাগরির তালিকা: ⭐ গুরুত্বপূর্ণ + সব টার্ম + পেজের প্রতিটি ক্যাটাগরি (টার্মের সংখ্যাসহ) */
+function populateQCat(){
+  var sel = qEl("qCat"); if(!sel) return;
+  var current = sel.value || "star";
+  sel.innerHTML = "";
+  [["star","⭐ গুরুত্বপূর্ণ টার্ম"],["all","সব টার্ম"]].forEach(function(pair){
+    var opt = document.createElement("option");
+    opt.value = pair[0];
+    opt.textContent = pair[1] + " (" + bnNum(quizPoolSize(pair[0])) + "টি)";
+    sel.appendChild(opt);
+  });
+  var group = document.createElement("optgroup");
+  group.label = "ক্যাটাগরি অনুযায়ী আলাদা পরীক্ষা";
+  Object.keys(CATS).forEach(function(k){
+    var opt = document.createElement("option");
+    opt.value = k;
+    opt.textContent = CATS[k] + " (" + bnNum(quizPoolSize(k)) + "টি)";
+    group.appendChild(opt);
+  });
+  sel.appendChild(group);
+  sel.value = current;
+  if(sel.value !== current) sel.value = "star";
+}
+/* বেছে নেওয়া ক্যাটাগরিতে কয়টি টার্ম আছে, আর চাওয়া প্রশ্ন তার বেশি হলে জানিয়ে দাও */
+function updateQCatHelp(){
+  var help = qEl("qCatHelp"); if(!help) return;
+  var available = quizPoolSize(qEl("qCat").value);
+  var count = Math.min(100, Math.max(1, parseInt(qEl("qCount").value, 10) || 10));
+  help.textContent = "এই ক্যাটাগরিতে " + bnNum(available) + "টি টার্ম আছে।" +
+    (count > available
+      ? " তুমি " + bnNum(count) + "টি প্রশ্ন বেছেছ — এই ক্যাটাগরি থেকে সর্বোচ্চ " +
+        bnNum(available) + "টি প্রশ্নই হবে, সময়ও হবে " + bnNum(available) + " মিনিট।"
+      : "");
 }
 
 function openQuizSetup(){
@@ -2383,6 +2453,8 @@ function openQuizSetup(){
   qEl("qPrev").style.display = "none";
   qEl("qNext").style.display = "none";
   qEl("qSubmit").style.display = "none";
+  qEl("qRetryWrong").style.display = "none";
+  qEl("qShare").style.display = "none";
   qEl("qRestart").style.display = "none";
   qEl("qSettings").style.display = "none";
   qEl("quiz").scrollIntoView({behavior:"smooth", block:"start"});
@@ -2419,11 +2491,8 @@ function checkEntry(){
 function startQuiz(){
   if(!checkEntry()) return;
   var count = Math.min(100, Math.max(1, parseInt(qEl("qCount").value, 10) || 10)); /* ১ থেকে সর্বোচ্চ ১০০টি প্রশ্ন */
-  var cat = qEl("qCat").value;
-  var pool;
-  if(cat === "hsc"){ pool = DATA.filter(isHSC); quiz.catLabel = "🎓 HSC ICT"; }
-  else if(cat === "all"){ pool = DATA.slice(); quiz.catLabel = "সব টার্ম"; }
-  else { pool = DATA.filter(function(d){ return d.star; }); quiz.catLabel = "⭐ গুরুত্বপূর্ণ টার্ম"; }
+  var chosen = quizPool(qEl("qCat").value);
+  var pool = chosen.pool;
   /* একই সংক্ষেপ একবারই আসুক */
   var seen = {}, uniq = [];
   shuffle(pool).forEach(function(d){
@@ -2431,6 +2500,11 @@ function startQuiz(){
     if(!seen[k]){ seen[k] = 1; uniq.push(d); }
   });
   var picked = uniq.slice(0, Math.min(count, uniq.length));
+  beginQuiz(picked, chosen.label);
+}
+/* বেছে নেওয়া টার্মগুলো দিয়ে পরীক্ষা শুরু — নতুন পরীক্ষা ও ভুলগুলোর পুনঃপরীক্ষা দুটোতেই */
+function beginQuiz(picked, label){
+  quiz.catLabel = label;
   quiz.qs = picked.map(function(d){
     var wrong = shuffle(DATA.filter(function(x){ return x.full !== d.full; })).slice(0,3)
       .map(function(x){ return x.full; });
@@ -2446,10 +2520,56 @@ function startQuiz(){
   qEl("qPlay").style.display = "";
   qEl("qReview").style.display = "none";
   qEl("qReview").innerHTML = "";
+  qEl("qRetryWrong").style.display = "none";
+  qEl("qShare").style.display = "none";
   qEl("qRestart").style.display = "none";
   qEl("qSettings").style.display = "none";
   showQ();
   qEl("quiz").scrollIntoView({behavior:"smooth", block:"start"});
+}
+
+/* শুধু ভুল/বাদ যাওয়া প্রশ্নগুলো দিয়ে আবার পরীক্ষা — নতুন করে অপশন সাজানো হয় */
+function startRetryWrong(){
+  if(!checkEntry()) return;
+  var wrong = quiz.answers.filter(function(a){ return !a.ok; })
+    .map(function(a){ return a.d; });
+  if(!wrong.length) return;
+  var label = quiz.catLabel.replace(/ — ভুলগুলো পুনরায়$/, "") + " — ভুলগুলো পুনরায়";
+  beginQuiz(shuffle(wrong), label);
+}
+/* ফলাফল শেয়ার: Web Share API থাকলে শেয়ার শিট, না হলে ক্লিপবোর্ডে কপি */
+function shareResult(){
+  if(!quiz.qs.length) return;
+  var pct = Math.round(quiz.score / quiz.qs.length * 100);
+  var url = "https://subirbiswasbd.github.io/ict-full-form-list/";
+  var text = "📝 ICT Full Form MCQ পরীক্ষায় আমি " + bnNum(quiz.score) + "/" + bnNum(quiz.qs.length) +
+    " (" + bnNum(pct) + "%) পেয়েছি! তুমিও পরীক্ষা দিয়ে দেখো 👇";
+  if(navigator.share){
+    navigator.share({title:"ICT Full Form List — MCQ ফলাফল", text:text, url:url})
+      .catch(function(e){ if(!e || e.name !== "AbortError") copyShareText(text + "\n" + url); });
+  }else{
+    copyShareText(text + "\n" + url);
+  }
+}
+function copyShareText(t){
+  function done(){
+    qEl("qMsg").textContent = "✅ ফলাফল কপি হয়েছে — যেখানে খুশি পেস্ট করে শেয়ার করো।";
+    qEl("qMsg").className = "qmsg ok";
+  }
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = t;
+    ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand("copy"); done(); }catch(e){}
+    ta.remove();
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(t).then(done, fallback);
+  }else{
+    fallback();
+  }
 }
 
 function startTimer(){
@@ -2528,24 +2648,100 @@ function selectQ(btn){
   qEl("qBarFill").style.width = Math.round(answeredCount() / quiz.qs.length * 100) + "%";
 }
 
+/* ডিভাইস/ব্রাউজার/প্ল্যাটফর্ম শনাক্তকরণ — ফলাফলের সঙ্গে পাঠানোর জন্য */
+function detectDevice(ua){
+  if(/iPad|Tablet|PlayBook|Silk/i.test(ua) || (/Android/i.test(ua) && !/Mobile/i.test(ua))) return "Tablet";
+  if(/Mobi|Android|iPhone|iPod|Windows Phone/i.test(ua)) return "Mobile";
+  return "Desktop";
+}
+function detectBrowser(ua){
+  var m;
+  if((m = ua.match(/Edg(?:A|iOS)?\/([\d.]+)/))) return "Microsoft Edge " + m[1];
+  if((m = ua.match(/OPR\/([\d.]+)/))) return "Opera " + m[1];
+  if((m = ua.match(/SamsungBrowser\/([\d.]+)/))) return "Samsung Internet " + m[1];
+  if((m = ua.match(/(?:Firefox|FxiOS)\/([\d.]+)/))) return "Firefox " + m[1];
+  if((m = ua.match(/(?:Chrome|CriOS)\/([\d.]+)/))) return "Chrome " + m[1];
+  if((m = ua.match(/Version\/([\d.]+).*Safari\//))) return "Safari " + m[1];
+  return "Unknown";
+}
+function detectPlatform(ua){
+  if(navigator.userAgentData && navigator.userAgentData.platform) return navigator.userAgentData.platform;
+  if(/Windows/i.test(ua)) return "Windows";
+  if(/Android/i.test(ua)) return "Android";
+  if(/iPhone|iPad|iPod/i.test(ua)) return "iOS";
+  if(/CrOS/i.test(ua)) return "ChromeOS";
+  if(/Mac OS X|Macintosh/i.test(ua)) return "macOS";
+  if(/Linux/i.test(ua)) return "Linux";
+  return navigator.platform || "";
+}
+function clientInfo(){
+  var ua = navigator.userAgent || "";
+  var tz = "";
+  try{ tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; }catch(e){}
+  return {
+    device: detectDevice(ua),
+    browser: detectBrowser(ua),
+    platform: detectPlatform(ua),
+    language: navigator.language || "",
+    screenSize: (window.screen ? window.screen.width + "x" + window.screen.height : ""),
+    timezone: tz,
+    referrer: document.referrer || ""
+  };
+}
+/* IP-ভিত্তিক অবস্থান — ব্যর্থ/দেরি হলে ফাঁকা থাকবে, পরীক্ষা বা ফলাফল আটকাবে না */
+function fetchIpInfo(){
+  var empty = {ip:"", country:"", region:"", city:""};
+  if(!window.fetch) return Promise.resolve(empty);
+  var ctrl = ("AbortController" in window) ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 5000) : null;
+  return fetch("https://ipapi.co/json/", ctrl ? {signal:ctrl.signal} : {})
+    .then(function(r){ return r.ok ? r.json() : {}; })
+    .then(function(d){
+      if(timer) clearTimeout(timer);
+      d = d || {};
+      return {
+        ip: d.ip || "",
+        country: d.country_name || d.country || "",
+        region: d.region || "",
+        city: d.city || ""
+      };
+    })
+    .catch(function(){
+      if(timer) clearTimeout(timer);
+      return empty;
+    });
+}
+
 function sendResult(pct){
   if(!RESULT_ENDPOINT) return;
-  try{
-    fetch(RESULT_ENDPOINT, {
-      method:"POST", mode:"no-cors",
-      headers:{"Content-Type":"text/plain"},
-      body:JSON.stringify({
-        time: new Date().toISOString(),
-        name: qEl("qName").value.trim(),
-        contact: qEl("qContact").value.trim(),
-        score: pct + "%",
-        total: quiz.qs.length,
-        category: quiz.catLabel,
-        correct: quiz.score,
-        district: qEl("qDistrict").value.trim()
-      })
-    });
-  }catch(e){}
+  var payload = {
+    time: new Date().toISOString(),
+    name: qEl("qName").value.trim(),
+    contact: qEl("qContact").value.trim(),
+    score: pct + "%",
+    total: quiz.qs.length,
+    category: quiz.catLabel,
+    correct: quiz.score,
+    district: qEl("qDistrict").value.trim()
+  };
+  var info = clientInfo();
+  Object.keys(info).forEach(function(k){ payload[k] = info[k]; });
+  payload.ip = ""; payload.country = ""; payload.region = ""; payload.city = "";
+  function post(){
+    try{
+      fetch(RESULT_ENDPOINT, {
+        method:"POST", mode:"no-cors",
+        headers:{"Content-Type":"text/plain"},
+        body:JSON.stringify(payload)
+      });
+    }catch(e){}
+  }
+  /* IP তথ্য এলে যোগ করে পাঠাও; না এলে ফাঁকা রেখেই পাঠাও */
+  fetchIpInfo().then(function(geo){
+    payload.ip = geo.ip; payload.country = geo.country;
+    payload.region = geo.region; payload.city = geo.city;
+    post();
+  }, post);
 }
 
 function showResult(){
@@ -2568,6 +2764,10 @@ function showResult(){
   qEl("qPrev").style.display = "none";
   qEl("qNext").style.display = "none";
   qEl("qSubmit").style.display = "none";
+  var wrongCount = quiz.qs.length - quiz.score;
+  qEl("qRetryWrong").style.display = wrongCount > 0 ? "" : "none";
+  qEl("qRetryWrong").textContent = "🔁 ভুল " + bnNum(wrongCount) + "টি আবার দাও";
+  qEl("qShare").style.display = "";
   qEl("qRestart").style.display = "";
   qEl("qSettings").style.display = "";
   var rev = qEl("qReview");
@@ -2591,9 +2791,13 @@ function showResult(){
 qEl("quizBtn").addEventListener("click", openQuizSetup);
 qEl("heroQuizBtn").addEventListener("click", openQuizSetup);
 populateQCount();
+populateQCat();
 qEl("qCount").addEventListener("change", updateTimerHelp);
+qEl("qCat").addEventListener("change", updateQCatHelp);
 updateTimerHelp();
 qEl("qStart").addEventListener("click", startQuiz);
+qEl("qRetryWrong").addEventListener("click", startRetryWrong);
+qEl("qShare").addEventListener("click", shareResult);
 qEl("qRestart").addEventListener("click", startQuiz);
 qEl("qSettings").addEventListener("click", openQuizSetup);
 qEl("qClose").addEventListener("click", function(){
