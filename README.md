@@ -1,10 +1,8 @@
-<div align="center">
+# 📘 ICT Full Form List: বাংলায় সহজ
 
-# 📘 ICT Full Form List
+**ICT-র দরকারি পূর্ণরূপ, সহজ বাংলায় সাজানো।** HSC, অনার্স, BCS, ব্যাংক, প্রাইমারি শিক্ষক, পল্লী বিদ্যুৎ, NTRCA ও সরকারি চাকরির পরীক্ষার জন্য।
 
-### সুবীর বিশ্বাস · SUBIR BISWAS
-
-HSC, অনার্স ও চাকরির পরীক্ষার জন্য ICT-র গুরুত্বপূর্ণ পূর্ণরূপের সুন্দর ও সহজ তালিকা
+ওয়েবসাইটে সরাসরি পড়া ও MCQ পরীক্ষা দেওয়া যায়, মোবাইল আর কম্পিউটার দুটোতেই।
 
 [![🌐 Live Website](https://img.shields.io/badge/🌐_Live_Website-খুলে_দেখো-0b2a5b?style=for-the-badge)](https://subirbiswasbd.github.io/ict-full-form-list/)
 [![📝 MCQ পরীক্ষা](https://img.shields.io/badge/📝_MCQ_পরীক্ষা-১–১০০_প্রশ্ন-f5a623?style=for-the-badge)](https://subirbiswasbd.github.io/ict-full-form-list/)
@@ -12,52 +10,162 @@ HSC, অনার্স ও চাকরির পরীক্ষার জন�
 ![মোট টার্ম](https://img.shields.io/badge/📚_মোট_টার্ম-১,১৫১-1e88e5?style=flat-square)
 ![গুরুত্বপূর্ণ](https://img.shields.io/badge/⭐_বারবার_আসে-৪৫২-f5a623?style=flat-square)
 ![ক্যাটাগরি](https://img.shields.io/badge/🗂️_ক্যাটাগরি-১৩-43a047?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-Single_File-E34F26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Responsive](https://img.shields.io/badge/Design-Responsive-0f766e?style=flat-square)
+![ভাষা](https://img.shields.io/badge/ভাষা-বাংলা-006A4E?style=flat-square)
 
-</div>
-
----
-
-## ✨ যা যা আছে
-
-| | |
-|---|---|
-| 📚 **১,১৫১টি পূর্ণরূপ** | বাংলা অর্থসহ, ১৩টি ক্যাটাগরিতে সাজানো |
-| ⭐ **গুরুত্বপূর্ণ টার্ম** | পরীক্ষায় বারবার আসে এমন ৪৫২টি আলাদা করে চিহ্নিত |
-| 🔍 **Search** | যেকোনো টার্ম লিখলেই সঙ্গে সঙ্গে পাওয়া যায় |
-| 🎓 **পরীক্ষাভিত্তিক Section** | HSC ICT · BCS · ব্যাংক · প্রাইমারি শিক্ষক · পল্লী বিদ্যুৎ · NTRCA · সরকারি চাকরি |
-| 🙈 **অনুশীলন মোড** | উত্তর ঢাকা থাকবে, কার্ডে চাপ দিলেই উত্তর দেখা যাবে |
-| 📝 **MCQ পরীক্ষা** | ১–১০০টি প্রশ্ন, প্রতি প্রশ্নে ১ মিনিট, শেষে স্কোর ও ঠিক-ভুল রিভিউ |
-| ⬇️ **লিস্ট ডাউনলোড** | অফলাইনে পড়ার জন্য |
+✨ বৈশিষ্ট্য · 📚 বিষয়বস্তু · 🚀 দ্রুত শুরু · 🧠 কীভাবে কাজ করে · 🎓 শিক্ষা · 👤 লেখক
 
 ---
 
-## 👤 তৈরি করেছেন
+## ✨ বৈশিষ্ট্য
 
-<div align="center">
+|  | বৈশিষ্ট্য | বিবরণ |
+| --- | --- | --- |
+| 📱 | **রেসপন্সিভ** | ফোন, ট্যাবলেট ও কম্পিউটারে একই রকম পরিষ্কার দেখায় |
+| 🔍 | **সার্চ** | যেকোনো টার্ম লিখলেই সঙ্গে সঙ্গে পাওয়া যায় |
+| 🎓 | **পরীক্ষাভিত্তিক Section** | HSC ICT, BCS, ব্যাংক, প্রাইমারি শিক্ষক, পল্লী বিদ্যুৎ, NTRCA, সরকারি চাকরি — বাটনে চাপ দিলেই সেই পরীক্ষার টার্ম |
+| ⭐ | **গুরুত্বপূর্ণ টার্ম** | পরীক্ষায় বারবার আসে এমন ৪৫২টি আলাদা করে চিহ্নিত |
+| 🙈 | **অনুশীলন মোড** | উত্তর ঢাকা থাকবে, কার্ডে চাপ দিলেই উত্তর দেখা যাবে |
+| 📝 | **MCQ পরীক্ষা** | ১–১০০টি প্রশ্ন, প্রতি প্রশ্নে ১ মিনিট, উত্তর বদলে শেষে একবারে সাবমিট |
+| 📊 | **স্কোর ও রিভিউ** | সাবমিটের পর স্কোর আর ঠিক-ভুলের রিভিউ |
+| ⬇️ | **লিস্ট ডাউনলোড** | অফলাইনে পড়ার জন্য এক ক্লিকে ডাউনলোড |
+| 📦 | **একটি মাত্র ফাইল** | পুরো ওয়েবসাইট `index.html`-এ, কোনো সার্ভার লাগে না |
 
-### সুবীর বিশ্বাস (SUBIR BISWAS)
+---
 
-🎓 অনার্স ২য় বর্ষ · রাষ্ট্রবিজ্ঞান বিভাগ · গোপালগঞ্জ সরকারি কলেজ · শিক্ষাবর্ষ ২০২৪–২০২৫
+## 📚 বিষয়বস্তু
 
-💻 HTML, CSS ও JavaScript দিয়ে ওয়েব ডেভেলপমেন্ট শিখছি
-✍️ বাংলায় শিক্ষামূলক কনটেন্ট তৈরি করি
+| | বিষয় |
+| --- | --- |
+| 📚 | ১,১৫১টি ICT পূর্ণরূপ, বাংলা অর্থসহ |
+| 🗂️ | ১৩টি ক্যাটাগরিতে সাজানো |
+| 🎓 | HSC ICT (বোর্ড পরীক্ষা) — আলাদা section |
+| ⭐ | ৪৫২টি বারবার-আসা গুরুত্বপূর্ণ টার্ম |
+| 📝 | MCQ পরীক্ষা — সব টার্ম, শুধু HSC ICT, অথবা ⭐ গুরুত্বপূর্ণগুলো থেকে |
 
-[![🌐 Portfolio](https://img.shields.io/badge/🌐_Portfolio-0b2a5b?style=for-the-badge)](https://subirbiswasbd.blogspot.com)
+প্রতিটি টার্মের সাথে বাংলা অর্থ দেওয়া আছে। একই সংক্ষেপের ভিন্ন প্রসঙ্গে ভিন্ন অর্থ থাকলে ক্যাটাগরি দেখে বুঝে নেওয়া যাবে।
+
+---
+
+## 🚀 দ্রুত শুরু
+
+### ধাপ ১: ওয়েবসাইট খুলুন
+
+উপরের **🌐 Live Website** বাটনে চাপ দিন। কোনো ইনস্টল লাগবে না।
+
+### ধাপ ২: পড়ুন ও পরীক্ষা দিন
+
+Search করে টার্ম খুঁজুন, section বাটনে চাপ দিয়ে পরীক্ষাভিত্তিক টার্ম দেখুন, অথবা **📝 MCQ পরীক্ষা** বাটনে চাপ দিয়ে নিজেকে যাচাই করুন।
+
+### ধাপ ৩ (ঐচ্ছিক): নিজের কাছে রাখুন
+
+রেপোর পাতায় সবুজ **Code** বোতাম চেপে **Download ZIP** নিন, তারপর `index.html` যেকোনো ব্রাউজারে খুলুন।
+
+---
+
+## 🧠 কীভাবে কাজ করে
+
+```
+index.html
+   │
+   ├─► HTML, CSS, JavaScript ও ১,১৫১টি টার্মের ডেটা, সব এক ফাইলের ভেতরে
+   │
+   ├─► GitHub Pages-এ প্রকাশিত ─► সরাসরি ওয়েবসাইট হিসেবে চলে
+   │
+   └─► MCQ পরীক্ষা ─► ব্রাউজারেই প্রশ্ন, টাইমার ও স্কোর হিসাব হয়
+```
+
+- বাংলা ফন্ট ঠিকভাবে দেখানোর ব্যবস্থা আছে, যুক্তাক্ষর সব ডিভাইসে ঠিক থাকে
+- কোনো বাইরের লাইব্রেরি বা সার্ভারের ওপর নির্ভরতা নেই
+- অ্যানিমেশন ও ইন্টারঅ্যাকশন সাধারণ JavaScript-এ লেখা
+
+---
+
+## 📁 ফোল্ডার কাঠামো
+
+```
+.
+├── index.html     # সম্পূর্ণ ওয়েবসাইট
+└── README.md      # এই ফাইল
+```
+
+---
+
+## ❓ সমস্যা-সমাধান
+
+| সমস্যা | সমাধান |
+| --- | --- |
+| নতুন update দেখা যাচ্ছে না | পেজটা refresh করুন, ফোনে পুরনো version ধরে থাকতে পারে |
+| ফন্ট ভাঙা দেখায় | আপডেট করা ব্রাউজারে খুলুন (Chrome, Firefox, Edge, Safari) |
+| Section বাটনে চাপ দিলে কিছু হয় না | পেজ refresh করে আবার চেষ্টা করুন |
+
+---
+
+## 🎓 শিক্ষা
+
+### 🏛️ অনার্স: রাষ্ট্রবিজ্ঞান
+
+|  |  |
+| --- | --- |
+| **প্রতিষ্ঠান** | গোপালগঞ্জ সরকারি কলেজ, গোপালগঞ্জ |
+| **বিভাগ** | রাষ্ট্রবিজ্ঞান |
+| **কোর্স** | অনার্স (স্নাতক সম্মান), দ্বিতীয় বর্ষ |
+| **শিক্ষাবর্ষ** | ২০২৪–২০২৫ |
+| **বিশ্ববিদ্যালয়** | জাতীয় বিশ্ববিদ্যালয় (কলেজটি এর অধিভুক্ত) |
+
+### 💻 ওয়েব ডেভেলপমেন্ট
+
+|  |  |
+| --- | --- |
+| **বর্তমান অবস্থা** | শিখছি |
+| **প্রযুক্তি** | HTML, CSS, JavaScript |
+| **প্রজেক্ট** | এই রেপোর ICT Full Form List ওয়েবসাইট |
+
+---
+
+## 👤 লেখক
+
+### সুবীর বিশ্বাস
+
+**Subir Biswas**
+
+অনার্স শিক্ষার্থী · ওয়েব ডেভেলপমেন্ট শিখছি
+
+শিক্ষামূলক কনটেন্ট বানিয়ে সবার সাথে শেয়ার করি।
+
+[![🌐 Portfolio](https://img.shields.io/badge/🌐_Portfolio-subirbiswasbd.blogspot.com-FF5722?style=for-the-badge)](https://subirbiswasbd.blogspot.com)
 [![👤 About Me](https://img.shields.io/badge/👤_About_Me-43a047?style=for-the-badge)](https://about.me/subirbiswasbd)
 [![🔗 সব Link](https://img.shields.io/badge/🔗_সব_Link-7b1fa2?style=for-the-badge)](https://linktr.ee/subirbiswasbd)
 
-[![GitHub](https://img.shields.io/badge/GitHub-subirbiswasbd-181717?style=flat-square&logo=github)](https://github.com/subirbiswasbd)
-[![Instagram](https://img.shields.io/badge/Instagram-@subirbiswasbd-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/subirbiswasbd)
-[![TikTok](https://img.shields.io/badge/TikTok-@subirbiswasbd-000000?style=flat-square&logo=tiktok)](https://www.tiktok.com/@subirbiswasbd)
-[![X](https://img.shields.io/badge/X-@subirbiswasbd-000000?style=flat-square&logo=x)](https://x.com/subirbiswasbd)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Subir_Biswas-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subirbiswasbd)
+[![TikTok](https://img.shields.io/badge/TikTok-@subirbiswasbd-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subirbiswasbd)
+[![Instagram](https://img.shields.io/badge/Instagram-@subirbiswasbd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/subirbiswasbd)
+[![X](https://img.shields.io/badge/X-@subirbiswasbd-000000?style=for-the-badge&logo=x)](https://x.com/subirbiswasbd)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Subir_Biswas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subirbiswasbd)
+[![GitHub](https://img.shields.io/badge/GitHub-subirbiswasbd-181717?style=for-the-badge&logo=github)](https://github.com/subirbiswasbd)
 
-</div>
+### আমার আরও কাজ
+
+- 🌐 **ব্লগ:** শিক্ষামূলক পোস্ট নিয়মিত আপডেট হয়
+- 📘 **English Grammar:** বাংলায় সহজ ইংরেজি ব্যাকরণ
+
+লিস্টটি কাজে লাগলে ⭐ **Star** দিন এবং ব্লগ ভিজিট করুন। ধন্যবাদ!
 
 ---
 
-<div align="center">
+## 🤝 মতামত ও অবদান
 
-HSC, অনার্স ও চাকরিপ্রার্থী শিক্ষার্থীদের কাজে লাগানোর জন্যই এই লিস্টটি বানানো। সবার জন্য শুভকামনা! 🎉
+ভুল পেলে বা নতুন টার্ম যোগ করার পরামর্শ থাকলে **Issue** খুলুন।
 
-</div>
+সংশোধনের জন্য **Pull Request** পাঠাতে পারেন।
+
+---
+
+## 📄 লাইসেন্স ও ব্যবহারের নিয়ম
+
+- © ২০২৬ সুবীর বিশ্বাস। **সর্বস্বত্ব সংরক্ষিত।**
+- ওয়েবসাইটের বিষয়বস্তু পুনর্ব্যবহার বা বিতরণের আগে লেখকের অনুমতি নিন।
+- ব্যক্তিগতভাবে পড়া ও শেখার জন্য ব্যবহারে কোনো বাধা নেই।
+
+বাংলায় তৈরি, বাঙালির জন্য ❤️
