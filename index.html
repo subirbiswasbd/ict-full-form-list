@@ -59,10 +59,15 @@ button{min-height:40px;cursor:pointer}
 .hero .byline b{color:var(--amber)}
 .hero .byline span{letter-spacing:2.5px;font-size:13px;font-weight:700;color:#bcd2e0;margin-left:6px}
 .exams{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.exams span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.32);color:#fff;font-weight:700;font-size:14px;padding:5px 13px;border-radius:999px;backdrop-filter:blur(4px)}
-.exams span.alt{background:var(--amber);color:#3a2a00}
-.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:10px 16px;min-width:118px}
+.exams button{background:rgba(255,255,255,.13);border:1.5px solid rgba(255,255,255,.38);color:#fff;font-weight:700;font-size:14.5px;padding:8px 15px;border-radius:999px;backdrop-filter:blur(4px);min-height:42px}
+.exams button.alt{background:var(--amber);border-color:var(--amber);color:#3a2a00}
+.exams button:active{transform:scale(.96)}
+.exams button[aria-pressed="true"]{background:#fff;border-color:#fff;color:#0b2a3f;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.exams button.alt[aria-pressed="true"]{background:#fff;border-color:var(--amber);color:#8a5f04;box-shadow:0 0 0 2px var(--amber),0 4px 14px rgba(0,0,0,.3)}
+.exams-hint{margin:10px 0 0;font-size:13.5px;color:#bcd2e0}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:10px 16px;min-width:118px;text-align:left;color:#fff}
+.stat:active{transform:scale(.97)}
 .stat b{display:block;font-size:26px;line-height:1.1;color:var(--amber)}
 .stat small{color:#bcd2e0;font-size:13px}
 
@@ -117,7 +122,8 @@ button{min-height:40px;cursor:pointer}
 }
 
 /* ---------- Cards ---------- */
-.resultline{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:20px 0 12px;flex-wrap:wrap}
+.resultline{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:20px 0 12px;flex-wrap:wrap;scroll-margin-top:178px}
+@media(max-width:640px){.resultline{scroll-margin-top:268px}}
 .resultline h2{font-family:"Noto Serif Bengali","Hind Siliguri","Noto Sans Bengali",Georgia,serif;font-size:clamp(20px,4vw,27px);margin:0}
 .resultline span{color:var(--muted);font-size:14.5px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(255px,100%),1fr));gap:11px;padding-bottom:8px}
@@ -309,14 +315,15 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
     <h1>ICT পূর্ণরূপের <span class="hl">মাস্টার লিস্ট</span></h1>
     <p class="byline">তৈরি করেছেন: <b>সুবীর বিশ্বাস</b> <span>SUBIR BISWAS</span></p>
     <p class="lead">হাজার হাজার টার্মের ভেতর থেকে পরীক্ষায় বারবার আসা সবচেয়ে গুরুত্বপূর্ণ পূর্ণরূপগুলো এক জায়গায় সাজানো — ইংরেজি Full Form-এর পাশাপাশি সহজ বাংলা অর্থসহ, যাতে মুখস্থ না করে বুঝে মনে রাখতে পারো।</p>
-    <div class="exams">
-      <span class="alt">🎓 HSC ICT</span><span>⭐ BCS</span><span>ব্যাংক</span><span>প্রাইমারি শিক্ষক</span><span>পল্লী বিদ্যুৎ</span>
-      <span>NTRCA</span><span>সরকারি চাকরি</span><span>অনার্স ICT</span>
+    <div class="exams" role="group" aria-label="পরীক্ষার সেকশন বেছে নাও">
+      <button type="button" class="alt" data-exam="hsc" aria-pressed="false">🎓 HSC ICT</button><button type="button" data-exam="bcs" aria-pressed="false">⭐ BCS</button><button type="button" data-exam="bank" aria-pressed="false">ব্যাংক</button><button type="button" data-exam="primary" aria-pressed="false">প্রাইমারি শিক্ষক</button><button type="button" data-exam="power" aria-pressed="false">পল্লী বিদ্যুৎ</button>
+      <button type="button" data-exam="ntrca" aria-pressed="false">NTRCA</button><button type="button" data-exam="govt" aria-pressed="false">সরকারি চাকরি</button><button type="button" data-exam="honours" aria-pressed="false">অনার্স ICT</button>
     </div>
+    <p class="exams-hint">👆 যেকোনো সেকশনে চাপ দিলেই সেই পরীক্ষার টার্মগুলো নিচে দেখাবে।</p>
     <div class="stats">
-      <div class="stat"><b id="statTotal">—</b><small>মোট টার্ম</small></div>
-      <div class="stat"><b id="statStar">—</b><small>⭐ বারবার আসে</small></div>
-      <div class="stat"><b id="statCat">—</b><small>ক্যাটাগরি</small></div>
+      <button type="button" class="stat" id="statTotalBtn" aria-label="সব টার্ম দেখাও"><b id="statTotal">—</b><small>মোট টার্ম</small></button>
+      <button type="button" class="stat" id="statStarBtn" aria-label="শুধু বারবার আসা গুরুত্বপূর্ণ টার্ম দেখাও"><b id="statStar">—</b><small>⭐ বারবার আসে</small></button>
+      <button type="button" class="stat" id="statCatBtn" aria-label="ক্যাটাগরির তালিকায় যাও"><b id="statCat">—</b><small>ক্যাটাগরি</small></button>
     </div>
     <button class="hero-cta" id="heroQuizBtn">📝 MCQ পরীক্ষা দাও <small>১–১০০ প্রশ্ন</small></button>
   </div>
@@ -2061,7 +2068,54 @@ var HSC_KEYS = {
   "psu|hw":1
 };
 function isHSC(d){ return d.cat==="hsc" || !!HSC_KEYS[d.abbr.toLowerCase()+"|"+d.cat]; }
-var state = {cat:"all", starOnly:false, query:"", practice:false};
+var state = {cat:"all", starOnly:false, query:"", practice:false, exam:null};
+/* উপরের সেকশন বাটন (HSC ICT, BCS, ব্যাংক …) — চাপ দিলে সেই পরীক্ষার টার্ম দেখাবে */
+var EXAMS = {
+  bcs:{label:"⭐ BCS — বারবার আসা গুরুত্বপূর্ণ টার্ম", test:function(d){ return !!d.star; }},
+  primary:{label:"প্রাইমারি শিক্ষক — বাংলাদেশ ও সরকারি প্রতিষ্ঠান", test:function(d){ return d.cat==="gov"; }},
+  ntrca:{label:"NTRCA — শিক্ষা ও শিক্ষক-সংক্রান্ত টার্ম", test:function(d){
+    if(d.cat!=="gov" && d.cat!=="gen" && d.cat!=="sw" && d.cat!=="hsc") return false;
+    return d.bn.indexOf("শিক্ষা")!==-1 || d.bn.indexOf("শিক্ষক")!==-1 ||
+      d.full.indexOf("Education")!==-1 || d.full.indexOf("Teacher")!==-1;
+  }},
+  govt:{label:"সরকারি চাকরি — সাধারণ জ্ঞান (চাকরি)", test:function(d){ return d.cat==="gen"; }},
+  honours:{label:"অনার্স ICT — মূল ICT ক্যাটাগরিগুলো", test:function(d){
+    return ["basic","hw","sw","net","mob","data","sec","ai"].indexOf(d.cat)!==-1;
+  }}
+};
+/* কোন সেকশন বাটনটা এখন চালু আছে তা দেখাও */
+function syncExamBtns(){
+  var btns = document.querySelectorAll(".exams button[data-exam]");
+  for(var i=0;i<btns.length;i++){
+    var k = btns[i].getAttribute("data-exam");
+    var on = state.exam ? state.exam===k
+      : (k==="hsc" && state.cat==="hsc") || (k==="bank" && state.cat==="bank") ||
+        (k==="power" && state.cat==="power");
+    btns[i].setAttribute("aria-pressed", on);
+  }
+}
+/* ফলাফলের তালিকা চোখের সামনে না থাকলে সেখানে স্ক্রল করে নিয়ে যাও */
+function ensureResultsVisible(){
+  var el = document.querySelector(".resultline");
+  if(!el) return;
+  var r = el.getBoundingClientRect();
+  if(r.top > window.innerHeight - 120 || r.bottom < 90){
+    el.scrollIntoView({behavior:"smooth", block:"start"});
+  }
+}
+function applyExam(key){
+  state.query = "";
+  document.getElementById("search").value = "";
+  if(key==="hsc" || key==="bank" || key==="power"){
+    state.exam = null; state.cat = key; state.starOnly = false;
+  } else {
+    state.exam = key; state.cat = "all";
+    state.starOnly = (key==="bcs");
+  }
+  document.getElementById("starBtn").setAttribute("aria-pressed", state.starOnly);
+  renderChips(); render();
+  ensureResultsVisible();
+}
 var BN_DIGITS = {"0":"০","1":"১","2":"২","3":"৩","4":"৪","5":"৫","6":"৬","7":"৭","8":"৮","9":"৯"};
 function bnNum(n){ return String(n).replace(/[0-9]/g, function(d){ return BN_DIGITS[d]; }); }
 function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
@@ -2069,7 +2123,8 @@ function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/
 function filtered(){
   var q = state.query.trim().toLowerCase();
   return DATA.filter(function(d){
-    if(state.cat==="hsc"){ if(!isHSC(d)) return false; }
+    if(state.exam && EXAMS[state.exam]){ if(!EXAMS[state.exam].test(d)) return false; }
+    else if(state.cat==="hsc"){ if(!isHSC(d)) return false; }
     else if(state.cat!=="all" && d.cat!==state.cat) return false;
     if(state.starOnly && !d.star) return false;
     if(q && (d.abbr+" "+d.full+" "+d.bn).toLowerCase().indexOf(q)===-1) return false;
@@ -2080,26 +2135,30 @@ function filtered(){
 function renderChips(){
   var counts = {};
   DATA.forEach(function(d){ counts[d.cat]=(counts[d.cat]||0)+1; if(d.cat!=="hsc" && isHSC(d)) counts.hsc=(counts.hsc||0)+1; });
-  var html = '<button class="chip" data-cat="all" aria-pressed="'+(state.cat==="all")+'">সব<span class="n">'+bnNum(DATA.length)+'</span></button>';
+  var html = '<button class="chip" data-cat="all" aria-pressed="'+(!state.exam && state.cat==="all")+'">সব<span class="n">'+bnNum(DATA.length)+'</span></button>';
   Object.keys(CATS).forEach(function(k){
-    html += '<button class="chip" data-cat="'+k+'" aria-pressed="'+(state.cat===k)+'">'+esc(CATS[k])+'<span class="n">'+bnNum(counts[k]||0)+'</span></button>';
+    html += '<button class="chip" data-cat="'+k+'" aria-pressed="'+(!state.exam && state.cat===k)+'">'+esc(CATS[k])+'<span class="n">'+bnNum(counts[k]||0)+'</span></button>';
   });
   document.getElementById("chips").innerHTML = html;
+  syncExamBtns();
   var chips = document.querySelectorAll(".chip");
   for(var i=0;i<chips.length;i++){
     chips[i].addEventListener("click", function(){
       state.cat = this.getAttribute("data-cat");
+      state.exam = null;
       renderChips(); render();
       var active = document.querySelector('.chip[aria-pressed="true"]');
       if(active && active.scrollIntoView) active.scrollIntoView({behavior:"smooth", inline:"center", block:"nearest"});
+      ensureResultsVisible();
     });
   }
 }
 
 function render(){
   var list = filtered();
-  var title = state.cat==="all" ? "সব টার্ম" : CATS[state.cat];
-  if(state.starOnly) title += " — শুধু ⭐ গুরুত্বপূর্ণ";
+  var title = (state.exam && EXAMS[state.exam]) ? EXAMS[state.exam].label
+    : state.cat==="all" ? "সব টার্ম" : CATS[state.cat];
+  if(state.starOnly && state.exam!=="bcs") title += " — শুধু ⭐ গুরুত্বপূর্ণ";
   document.getElementById("resultTitle").textContent = title;
   document.getElementById("resultCount").textContent = bnNum(list.length)+"টি টার্ম দেখাচ্ছে";
   var grid = document.getElementById("grid");
@@ -2132,15 +2191,39 @@ document.getElementById("search").addEventListener("input", function(){
 });
 document.getElementById("starBtn").addEventListener("click", function(){
   state.starOnly = !state.starOnly;
+  if(!state.starOnly && state.exam==="bcs"){ state.exam = null; renderChips(); }
   this.setAttribute("aria-pressed", state.starOnly);
   render();
+  ensureResultsVisible();
 });
 document.getElementById("practiceBtn").addEventListener("click", function(){
   state.practice = !state.practice;
   this.setAttribute("aria-pressed", state.practice);
   document.body.classList.toggle("practice", state.practice);
   render();
+  if(state.practice) ensureResultsVisible();
 });
+/* সেকশন বাটন ও উপরের সংখ্যার বাক্সগুলো */
+(function(){
+  var btns = document.querySelectorAll(".exams button[data-exam]");
+  for(var i=0;i<btns.length;i++){
+    btns[i].addEventListener("click", function(){
+      applyExam(this.getAttribute("data-exam"));
+    });
+  }
+  document.getElementById("statTotalBtn").addEventListener("click", function(){
+    state.exam = null; state.cat = "all"; state.starOnly = false; state.query = "";
+    document.getElementById("search").value = "";
+    document.getElementById("starBtn").setAttribute("aria-pressed", false);
+    renderChips(); render(); ensureResultsVisible();
+  });
+  document.getElementById("statStarBtn").addEventListener("click", function(){
+    applyExam("bcs");
+  });
+  document.getElementById("statCatBtn").addEventListener("click", function(){
+    document.querySelector(".toolbar").scrollIntoView({behavior:"smooth", block:"start"});
+  });
+})();
 document.getElementById("dlBtn").addEventListener("click", function(){
   var list = filtered();
   var lines = ["ICT Full Form List ("+list.length+" terms)", "HSC ICT / BCS / Bank / Primary / Palli Bidyut / Honours ICT", ""];
