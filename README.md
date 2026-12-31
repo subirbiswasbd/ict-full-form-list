@@ -1,4 +1,4 @@
-# 📘 ICT Full Form List: বাংলায় সহজ
+# <img src="assets/favicon-192.png" width="36" alt="ICT favicon"> 📘 ICT Full Form List: বাংলায় সহজ
 
 ![ICT Full Form List — Subir Biswas](assets/banner.png)
 
