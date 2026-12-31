@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#0b2a3f">
 <meta name="author" content="Subir Biswas (সুবীর বিশ্বাস)">
 <meta name="description" content="HSC ICT, অনার্স ICT, BCS, ব্যাংক, প্রাইমারি ও পল্লী বিদ্যুৎ পরীক্ষার জন্য বাংলা অর্থসহ ICT পূর্ণরূপের মাস্টার লিস্ট — তৈরি করেছেন সুবীর বিশ্বাস।">
-<!-- Favicon: inline SVG (SB monogram) — single file-এই থাকে, GitHub Pages-এও কাজ করে -->
+<!-- Favicon: inline SVG (SB monogram) -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2a3f'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%230e7c7b' stroke-width='2'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='27' font-weight='700' letter-spacing='1' fill='%23e8a317' text-anchor='middle'%3ESB%3C/text%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2a3f'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%230e7c7b' stroke-width='2'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='27' font-weight='700' letter-spacing='1' fill='%23e8a317' text-anchor='middle'%3ESB%3C/text%3E%3C/svg%3E">
 <title>ICT Full Form List | সুবীর বিশ্বাস (SUBIR BISWAS) — HSC ICT, BCS, Bank, Primary, Palli Bidyut</title>
@@ -161,6 +161,7 @@ body.practice .card{cursor:pointer}
 .opt{text-align:left;background:var(--surface2);border:2px solid var(--line);border-radius:13px;padding:12px 15px;
   font-size:15.5px;font-weight:600;color:var(--ink);min-height:52px;line-height:1.4}
 .opt:hover{border-color:var(--teal)}
+.opt.sel{background:var(--teal-soft);border-color:var(--teal)}
 .opt.right{background:#e6f4ea;border-color:var(--green);color:#14532d}
 .opt.wrong{background:#fdecea;border-color:var(--red);color:#7b1d14}
 @media (prefers-color-scheme:dark){.opt.right{background:#123324;color:#a9dfbf}.opt.wrong{background:#3a1712;color:#f3b8ae}}
@@ -193,6 +194,7 @@ body.practice .card{cursor:pointer}
 .qtimer.low{background:#fdecea;color:var(--red)}
 .opt .tick{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;flex:none;
   border:2px solid var(--muted);border-radius:7px;margin-right:9px;font-size:16px;font-weight:700;vertical-align:-6px;background:var(--surface)}
+.opt.sel .tick{background:var(--teal);border-color:var(--teal);color:#fff}
 .opt.right .tick{background:var(--green);border-color:var(--green);color:#fff}
 .opt.wrong .tick{background:var(--red);border-color:var(--red);color:#fff}
 .qreview{margin-top:16px;display:none}
@@ -206,22 +208,12 @@ body.practice .card{cursor:pointer}
 .qerr{color:var(--red);font-weight:700;font-size:15px;margin:12px 0 0;line-height:1.55}
 .qsetup input.bad,.qsetup select.bad{border-color:var(--red);background:#fdecea}
 @media (prefers-color-scheme:dark){.qsetup input.bad,.qsetup select.bad{background:#3a1712}}
-.gh details{margin:0 0 16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);border-radius:13px;padding:13px 15px}
-.gh summary{cursor:pointer;font-weight:700;color:#fff;font-size:15.5px;min-height:32px}
-.gh pre{background:#061a29;color:#cfe8d8;border-radius:11px;padding:14px;overflow-x:auto;font-size:13px;line-height:1.6;margin:12px 0}
-.gh .copybtn{background:#fff;border-color:#fff;color:#0b2a3f;font-weight:700}
 
 /* ---------- Notes / footer ---------- */
 .notes{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:26px 0 10px;box-shadow:var(--shadow)}
 .notes h3{font-family:"Noto Serif Bengali","Hind Siliguri","Noto Sans Bengali",Georgia,serif;margin:0 0 10px;font-size:20px}
 .notes ul{margin:0;padding-left:20px;line-height:1.75;font-size:15px;color:var(--ink)}
 .notes li::marker{color:var(--amber)}
-.gh{background:var(--navy);color:#e6f0f6;border-radius:16px;padding:20px;margin:14px 0 10px}
-.gh h3{font-family:"Noto Serif Bengali","Hind Siliguri","Noto Sans Bengali",Georgia,serif;margin:0 0 6px;font-size:21px;color:#fff}
-.gh p{margin:0 0 14px;color:#bcd2e0;font-size:15px;line-height:1.65}
-.gh ol{margin:0 0 16px;padding-left:22px;line-height:1.85;font-size:15px}
-.gh code{background:rgba(255,255,255,.14);padding:1px 7px;border-radius:6px;font-size:13.5px}
-.gh .tbtn{background:var(--amber);border-color:var(--amber);color:#3a2a00;font-weight:700}
 
 /* ---------- Social / watermark ---------- */
 body::before{content:"SUBIR BISWAS";position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
@@ -350,19 +342,19 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
   <section class="how">
     <div><span class="ic">⭐</span><b>আগে তারা-চিহ্নিতগুলো পড়ো</b><p>⭐ দেওয়া টার্মগুলো BCS, ব্যাংক, প্রাইমারি ও পল্লী বিদ্যুতের পরীক্ষায় সবচেয়ে বেশি আসে। সময় কম থাকলে শুধু এগুলোই শেষ করো।</p></div>
     <div><span class="ic">🙈</span><b>অনুশীলন মোডে নিজেকে যাচাই করো</b><p>অনুশীলন মোড চালু করলে উত্তর ঢাকা থাকবে। মনে মনে বলো, তারপর কার্ডে চাপ দিলেই উত্তর দেখা যাবে।</p></div>
-    <div><span class="ic">📝</span><b>MCQ পরীক্ষা দাও</b><p>১০ থেকে সর্বোচ্চ ১০০টি পর্যন্ত প্রশ্ন বেছে নাও (১০টি করে বাড়িয়ে: ১০, ২০, ৩০ … ১০০) — সব টার্ম, শুধু HSC ICT, নাকি ⭐ গুরুত্বপূর্ণগুলো থেকে। চাইলে টাইমারও চালু করা যাবে, শেষে ভুল উত্তরগুলো রিভিউসহ দেখতে পাবে।</p></div>
+    <div><span class="ic">📝</span><b>MCQ পরীক্ষা দাও</b><p>১০ থেকে সর্বোচ্চ ১০০টি পর্যন্ত প্রশ্ন বেছে নাও (১০টি করে বাড়িয়ে: ১০, ২০, ৩০ … ১০০) — সব টার্ম, শুধু HSC ICT, নাকি ⭐ গুরুত্বপূর্ণগুলো থেকে। প্রতি প্রশ্নে ১ মিনিট করে সময় থাকবে; উত্তর বেছে-বদলে শেষে একবারে সাবমিট করলে স্কোর ও ঠিক-ভুল রিভিউসহ দেখতে পাবে।</p></div>
   </section>
 
   <section class="quiz" id="quiz" aria-live="polite">
     <div class="qhead"><b id="qTitle">📝 MCQ পরীক্ষা</b>
       <span style="display:inline-flex;gap:8px;flex-wrap:wrap">
-        <span class="qtimer" id="qTimer">⏱️ ০:৩০</span>
+        <span class="qtimer" id="qTimer">⏱️ ১০:০০</span>
         <span class="score" id="qScore">স্কোর: ০/০</span>
       </span>
     </div>
 
     <div id="qSetup">
-      <p class="qsub" style="margin:12px 0 0">পরীক্ষা শুরুর আগে <b>নাম</b>, <b>ইমেইল অথবা মোবাইল নম্বর</b> (যেকোনো একটি) আর <b>তোমার জেলা</b> দিতেই হবে — এগুলো ছাড়া পরীক্ষা শুরু হবে না। তারপর প্রশ্নের সংখ্যা আর ক্যাটাগরি বেছে নাও। উত্তরে টিক (✓) দিলেই সঙ্গে সঙ্গে ঠিক-ভুল জানতে পারবে। <b>quiz শেষ হলে তোমার নাম, যোগাযোগ, জেলা ও স্কোর Google Sheet-এ জমা হবে।</b></p>
+      <p class="qsub" style="margin:12px 0 0">পরীক্ষা শুরুর আগে <b>নাম</b>, <b>ইমেইল অথবা মোবাইল নম্বর</b> (যেকোনো একটি) আর <b>তোমার জেলা</b> দিতেই হবে — এগুলো ছাড়া পরীক্ষা শুরু হবে না। তারপর প্রশ্নের সংখ্যা আর ক্যাটাগরি বেছে নাও। সব প্রশ্নের উত্তর বেছে শেষে একবারে <b>সাবমিট</b> করো — সাবমিটের আগে যেকোনো উত্তর বদলাতে পারবে, আর সাবমিটের পরই স্কোর ও ঠিক-ভুল দেখতে পাবে।</p>
       <div class="qsetup">
         <label>কয়টি প্রশ্ন?
           <select id="qCount">
@@ -377,7 +369,7 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
             <option value="90">৯০টি প্রশ্ন</option>
             <option value="100">১০০টি প্রশ্ন (সর্বোচ্চ)</option>
           </select>
-          <small class="qhelp">সর্বোচ্চ ১০০টি প্রশ্ন দেওয়া যাবে।</small>
+          <small class="qhelp" id="qTimerHelp">১০টি প্রশ্নে সময় ১০ মিনিট (প্রতি প্রশ্নে ১ মিনিট)।</small>
         </label>
         <label>কোন ক্যাটাগরি থেকে?
           <select id="qCat">
@@ -386,19 +378,11 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
             <option value="all">সব টার্ম</option>
           </select>
         </label>
-        <label>টাইমার (ঐচ্ছিক)
-          <select id="qTimerSel">
-            <option value="0" selected>টাইমার ছাড়া</option>
-            <option value="30">প্রতি প্রশ্নে ৩০ সেকেন্ড</option>
-            <option value="60">প্রতি প্রশ্নে ১ মিনিট</option>
-          </select>
-          <small class="qhelp" id="qTimerHelp">টাইমার ছাড়া — নিজের গতিতে উত্তর দাও।</small>
-        </label>
         <label>তোমার নাম <span class="req">*</span>
-          <input id="qName" type="text" placeholder="Example: Subir Biswas" autocomplete="name" required>
+          <input id="qName" type="text" placeholder="তোমার নাম লেখো" autocomplete="name" required>
         </label>
         <label>ইমেইল অথবা মোবাইল নম্বর <span class="req">*</span>
-          <input id="qContact" type="text" placeholder="Example: subirbiswasofficial@gmail.com / +8801577063015" autocomplete="email" required>
+          <input id="qContact" type="text" placeholder="ইমেইল অথবা ফোন নম্বর লেখো" autocomplete="email" required>
         </label>
         <label>তোমার জেলা (District) <span class="req">*</span>
           <select id="qDistrict" required aria-required="true">
@@ -501,7 +485,9 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
 
     <div class="qfoot">
       <span class="qmsg" id="qMsg"></span>
+      <button class="tbtn" id="qPrev" style="display:none">← আগের প্রশ্ন</button>
       <button class="tbtn primary" id="qNext" style="display:none">পরের প্রশ্ন →</button>
+      <button class="tbtn primary" id="qSubmit" style="display:none">✅ সাবমিট করো</button>
       <button class="tbtn primary" id="qRestart" style="display:none">🔁 আবার পরীক্ষা দাও</button>
       <button class="tbtn" id="qSettings" style="display:none">⚙️ সেটিং বদলাও</button>
       <button class="tbtn" id="qClose">বন্ধ করো</button>
@@ -565,52 +551,6 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
         <span>ইমেইল করো</span>
       </a>
     </div>
-  </section>
-  <section class="gh">
-    <h3>GitHub Pages-এ এই পেজটা প্রকাশ করতে চাইলে</h3>
-    <p>পুরো পেজটা একটাই HTML ফাইলে তৈরি — আলাদা CSS/JS ফাইল লাগবে না, favicon-ও ফাইলের ভেতরেই দেওয়া আছে। ফাইলটা UTF-8-এ তৈরি আর বাংলা ফন্ট (Hind Siliguri + Noto Sans Bengali) অনলাইন থেকে লোড হয়, তাই GitHub Pages-এ তুললেও বাংলা লেখা বা ফন্ট ভাঙবে না। নিচের বোতামে <code>index.html</code> ডাউনলোড করে GitHub-এ তুললেই হবে।</p>
-    <ol>
-      <li>GitHub-এ নতুন repository বানাও, যেমন <code>ict-full-form-list</code></li>
-      <li>ডাউনলোড করা <code>index.html</code> ফাইলটা repository-তে upload করো</li>
-      <li>Repository-র <b>Settings → Pages</b>-এ যাও</li>
-      <li>Branch হিসেবে <code>main</code> আর folder <code>/ (root)</code> বেছে <b>Save</b> করো — কিছুক্ষণের মধ্যেই তোমার পেজের লিংক তৈরি হয়ে যাবে</li>
-    </ol>
-    <p><b>✅ ভিজিটরের MCQ ফলাফল Google Sheet-এ যুক্ত আছে:</b> Apps Script Web app URL বসানো হয়ে গেছে। এখন quiz শেষ হলেই ভিজিটরের নাম, ইমেইল/মোবাইল নম্বর, জেলা ও স্কোর সরাসরি তোমার <b>“ICT Quiz Results - SUBIR BISWAS”</b> Google Sheet-এ জমা হবে (কলাম: Time, Name, Email/Phone, Score, Total, Category, Correct, জেলা (District))। পরীক্ষা শুরুর আগে ভিজিটরকে নাম, ইমেইল অথবা মোবাইল নম্বর আর বাংলাদেশের ৬৪ জেলার মধ্যে নিজের জেলা বেছে নিতেই হয়, আর পরীক্ষা শেষে সেই তথ্যসহ ফলাফল Sheet-এ পাঠিয়ে দেওয়া হয়। জেলা (District) কলামে (H কলাম) তথ্য পেতে নিচের হালনাগাদ Apps Script কোডটা Sheet-এ বসিয়ে Web app-টা নতুন version হিসেবে আবার Deploy করতে হবে।</p>
-    <details>
-      <summary>⚙️ মালিকের জন্য সেটআপ — সম্পন্ন ✅ (Apps Script কোড ও ধাপ, প্রয়োজনে আবার দেখার জন্য)</summary>
-      <ol style="margin-top:12px">
-        <li>Google Drive থেকে <b>“ICT Quiz Results - SUBIR BISWAS”</b> Sheet-টা খোলো</li>
-        <li>মেনু থেকে <b>Extensions → Apps Script</b>-এ যাও, আগের কোড মুছে নিচের কোডটা paste করো, তারপর Save করো</li>
-        <li><b>Deploy → New deployment → ⚙️ → Web app</b> বেছে নাও</li>
-        <li><b>Execute as: Me</b> আর <b>Who has access: Anyone</b> দিয়ে <b>Deploy</b> করো (অনুমতি চাইলে Allow করো)</li>
-        <li>✅ পাওয়া <b>Web app URL</b>-টা এই ফাইলের কোডে <code>RESULT_ENDPOINT</code>-এ বসানো হয়ে গেছে</li>
-        <li>✅ সেটআপ সম্পন্ন — এখন থেকে quiz শেষ হলেই প্রতিটি পরীক্ষার ফলাফল Google Sheet-এ জমা হবে</li>
-      </ol>
-      <pre id="appsScriptCode">function doPost(e) {
-  var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
-  var d = JSON.parse(e.postData.contents);
-  sheet.appendRow([
-    d.time || new Date(),
-    d.name || "",
-    d.contact || "",
-    d.score || "",
-    d.total || "",
-    d.category || "",
-    d.correct || "",
-    d.district || ""
-  ]);
-  return ContentService
-    .createTextOutput(JSON.stringify({ ok: true }))
-    .setMimeType(ContentService.MimeType.JSON);
-}
-
-function doGet() {
-  return ContentService.createTextOutput("ICT Quiz Results endpoint is working.");
-}</pre>
-      <button class="tbtn copybtn" id="copyScriptBtn" type="button">📋 Apps Script কোড কপি করো</button>
-      <span id="copyMsg" style="margin-left:9px;font-weight:600"></span>
-    </details>
-    <button class="tbtn" id="ghDlBtn">⬇️ index.html ডাউনলোড করো (GitHub-এর জন্য)</button>
   </section>
 
   <section class="about" id="about" aria-label="পরিচিতি — সুবীর বিশ্বাস">
@@ -2224,29 +2164,11 @@ document.getElementById("dlBtn").addEventListener("click", function(){
   setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
 });
 
-document.getElementById("ghDlBtn").addEventListener("click", function(){
-  var clone = document.documentElement.cloneNode(true);
-  var grid = clone.querySelector("#grid"); if(grid) grid.innerHTML = "";
-  var chips = clone.querySelector("#chips"); if(chips) chips.innerHTML = "";
-  var quizEl = clone.querySelector("#quiz"); if(quizEl) quizEl.classList.remove("open");
-  clone.querySelector("body").classList.remove("practice");
-  var html = "<!doctype html>\n" + clone.outerHTML;
-  /* UTF-8 BOM: GitHub/Windows-এ বাংলা লেখা যাতে না ভাঙে */
-  var blob = new Blob(["\ufeff"+html], {type:"text/html;charset=utf-8"});
-  var a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = "index.html";
-  document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
-});
 
 /* ---------- MCQ পরীক্ষা (Quiz) ---------- */
-/* Google Sheet যুক্ত করা আছে: quiz শেষ হলে ভিজিটরের নাম, যোগাযোগ, জেলা ও
-   স্কোর নিচের Apps Script Web app URL-এ POST হয়ে
-   “ICT Quiz Results - SUBIR BISWAS” Sheet-এ জমা হবে। */
 var RESULT_ENDPOINT = "https://script.google.com/macros/s/AKfycbwMJz29ZQmqn15gplfqqUt-Qfgvb1KtCvC4t6JSNJCgtWiAr0-UvUiY_yTVt2zw6JY/exec";
 
-var quiz = {qs:[], idx:0, score:0, answered:false, answers:[], timerId:null, timeLeft:0, perQ:0, catLabel:""};
+var quiz = {qs:[], idx:0, score:0, selections:[], answers:[], submitted:false, autoSubmitted:false, sent:false, timerId:null, timeLeft:0, catLabel:""};
 function shuffle(arr){
   var a = arr.slice();
   for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; }
@@ -2255,16 +2177,12 @@ function shuffle(arr){
 function qEl(id){ return document.getElementById(id); }
 function stopTimer(){ if(quiz.timerId){ clearInterval(quiz.timerId); quiz.timerId = null; } }
 function fmtTime(s){ return bnNum(Math.floor(s/60))+":"+bnNum(("0"+(s%60)).slice(-2)); }
-/* প্রশ্ন যত বাড়বে, টাইমারের মোট সময়ও সেই অনুপাতে বাড়বে (প্রতি প্রশ্নের সময় একই থাকবে) */
+/* প্রতি প্রশ্নে ১ মিনিট: ৩০টি প্রশ্নে ৩০ মিনিট, ২৫টি প্রশ্নে ২৫ মিনিট */
 function updateTimerHelp(){
   var help = qEl("qTimerHelp"); if(!help) return;
   var count = Math.min(100, parseInt(qEl("qCount").value, 10) || 10);
-  var perQ = parseInt(qEl("qTimerSel").value, 10) || 0;
-  if(!perQ){ help.textContent = "টাইমার ছাড়া — নিজের গতিতে উত্তর দাও।"; return; }
-  var totalMin = Math.round(count * perQ / 60);
-  var perText = perQ === 60 ? "১ মিনিট" : bnNum(perQ) + " সেকেন্ড";
-  help.textContent = bnNum(count) + "টি প্রশ্নে মোট সময় সর্বোচ্চ প্রায় " + bnNum(totalMin) +
-    " মিনিট (প্রতি প্রশ্নে " + perText + " করে)।";
+  help.textContent = bnNum(count) + "টি প্রশ্নে সময় " + bnNum(count) +
+    " মিনিট (প্রতি প্রশ্নে ১ মিনিট)।";
 }
 
 function openQuizSetup(){
@@ -2277,7 +2195,9 @@ function openQuizSetup(){
   qEl("qScore").textContent = "স্কোর: ০/০";
   qEl("qTimer").style.display = "none";
   qEl("qMsg").textContent = ""; qEl("qMsg").className = "qmsg";
+  qEl("qPrev").style.display = "none";
   qEl("qNext").style.display = "none";
+  qEl("qSubmit").style.display = "none";
   qEl("qRestart").style.display = "none";
   qEl("qSettings").style.display = "none";
   qEl("quiz").scrollIntoView({behavior:"smooth", block:"start"});
@@ -2297,7 +2217,7 @@ function checkEntry(){
   districtEl.classList.toggle("bad", !district);
   var msg = "", focusEl = null;
   if(name.length < 2){ msg = "⚠️ পরীক্ষা শুরুর আগে তোমার নাম দিতে হবে।"; focusEl = nameEl; }
-  else if(!validContact(contact)){ msg = "⚠️ সঠিক ইমেইল অথবা মোবাইল নম্বর দাও — উদাহরণ: subirbiswasofficial@gmail.com অথবা +8801577063015।"; focusEl = contactEl; }
+  else if(!validContact(contact)){ msg = "⚠️ সঠিক ইমেইল অথবা মোবাইল নম্বর দাও।"; focusEl = contactEl; }
   else if(!district){ msg = "⚠️ তোমার জেলা বেছে নাও — জেলা ছাড়া পরীক্ষা শুরু হবে না।"; focusEl = districtEl; }
   err.textContent = msg;
   err.style.display = msg ? "" : "none";
@@ -2315,7 +2235,6 @@ function startQuiz(){
   if(!checkEntry()) return;
   var count = Math.min(100, Math.max(10, parseInt(qEl("qCount").value, 10) || 10)); /* সর্বোচ্চ ১০০টি প্রশ্ন */
   var cat = qEl("qCat").value;
-  quiz.perQ = parseInt(qEl("qTimerSel").value, 10) || 0;
   var pool;
   if(cat === "hsc"){ pool = DATA.filter(isHSC); quiz.catLabel = "🎓 HSC ICT"; }
   else if(cat === "all"){ pool = DATA.slice(); quiz.catLabel = "সব টার্ম"; }
@@ -2333,6 +2252,10 @@ function startQuiz(){
     return {d:d, opts:shuffle(wrong.concat([d.full]))};
   });
   quiz.idx = 0; quiz.score = 0; quiz.answers = [];
+  quiz.selections = quiz.qs.map(function(){ return null; });
+  quiz.submitted = false; quiz.autoSubmitted = false; quiz.sent = false;
+  stopTimer();
+  quiz.timeLeft = quiz.qs.length * 60; /* প্রতি প্রশ্নে ১ মিনিট */
   qEl("quiz").classList.add("open");
   qEl("qSetup").style.display = "none";
   qEl("qPlay").style.display = "";
@@ -2345,85 +2268,83 @@ function startQuiz(){
 }
 
 function startTimer(){
-  stopTimer();
   var t = qEl("qTimer");
-  if(!quiz.perQ){ t.style.display = "none"; return; }
-  quiz.timeLeft = quiz.perQ;
   t.style.display = "";
-  t.className = "qtimer";
-  t.textContent = "⏱️ " + fmtTime(quiz.timeLeft);
+  t.className = quiz.timeLeft <= 60 ? "qtimer low" : "qtimer";
+  t.textContent = "⏱️ " + fmtTime(Math.max(quiz.timeLeft, 0));
+  if(quiz.timerId) return; /* পুরো পরীক্ষার একটাই টাইমার চলতে থাকে */
   quiz.timerId = setInterval(function(){
     quiz.timeLeft--;
     t.textContent = "⏱️ " + fmtTime(Math.max(quiz.timeLeft, 0));
-    if(quiz.timeLeft <= 10) t.className = "qtimer low";
-    if(quiz.timeLeft <= 0){ stopTimer(); answerQ(null); }
+    if(quiz.timeLeft <= 60) t.className = "qtimer low";
+    if(quiz.timeLeft <= 0){ stopTimer(); expireQuiz(); }
   }, 1000);
+}
+function expireQuiz(){
+  /* সময় শেষ হলে নিজে থেকেই সাবমিট হয়ে যাবে */
+  submitQuiz(true);
+}
+function answeredCount(){
+  return quiz.selections.filter(function(v){ return v !== null; }).length;
+}
+function submitQuiz(auto){
+  if(quiz.submitted || !quiz.qs.length) return;
+  quiz.submitted = true;
+  quiz.autoSubmitted = !!auto;
+  stopTimer();
+  quiz.score = 0;
+  quiz.answers = quiz.qs.map(function(q,i){
+    var chosen = quiz.selections[i];
+    var ok = chosen === q.d.full;
+    if(ok) quiz.score++;
+    return {d:q.d, chosen:chosen, ok:ok};
+  });
+  showResult();
 }
 
 function showQ(){
-  quiz.answered = false;
   var q = quiz.qs[quiz.idx];
   qEl("qTitle").textContent = "📝 MCQ পরীক্ষা — প্রশ্ন " + bnNum(quiz.idx+1) + " / " + bnNum(quiz.qs.length);
-  qEl("qScore").textContent = "স্কোর: " + bnNum(quiz.score) + "/" + bnNum(quiz.idx);
-  qEl("qBarFill").style.width = Math.round(quiz.idx / quiz.qs.length * 100) + "%";
+  qEl("qScore").textContent = "উত্তর দিয়েছ: " + bnNum(answeredCount()) + "/" + bnNum(quiz.qs.length);
+  qEl("qBarFill").style.width = Math.round(answeredCount() / quiz.qs.length * 100) + "%";
   qEl("qText").innerHTML = '<span class="qa">' + esc(q.d.abbr) + '</span>-এর পূর্ণরূপ কোনটি?';
-  qEl("qSub").textContent = "ক্যাটাগরি: " + CATS[q.d.cat] + " · সঠিক উত্তরে টিক (✓) দাও";
+  qEl("qSub").textContent = "ক্যাটাগরি: " + CATS[q.d.cat] + " · উত্তরে টিক (✓) দাও — সাবমিটের আগে বদলাতে পারবে";
   qEl("qMsg").textContent = ""; qEl("qMsg").className = "qmsg";
-  qEl("qNext").style.display = "none";
+  qEl("qPrev").style.display = quiz.idx > 0 ? "" : "none";
+  qEl("qNext").style.display = quiz.idx+1 < quiz.qs.length ? "" : "none";
+  qEl("qSubmit").style.display = "";
   var letters = ["ক","খ","গ","ঘ"];
+  var sel = quiz.selections[quiz.idx];
   qEl("qOpts").innerHTML = q.opts.map(function(o,i){
-    return '<button type="button" class="opt" data-val="' + esc(o) + '"><span class="tick" aria-hidden="true"></span>' + letters[i] + '. ' + esc(o) + '</button>';
+    var isSel = o === sel;
+    return '<button type="button" class="opt' + (isSel ? ' sel' : '') + '" data-val="' + esc(o) +
+      '" aria-pressed="' + isSel + '"><span class="tick" aria-hidden="true">' + (isSel ? '✓' : '') +
+      '</span>' + letters[i] + '. ' + esc(o) + '</button>';
   }).join("");
   var opts = document.querySelectorAll("#qOpts .opt");
   for(var i=0;i<opts.length;i++){
-    opts[i].addEventListener("click", function(){ answerQ(this); });
+    opts[i].addEventListener("click", function(){ selectQ(this); });
   }
   startTimer();
 }
 
-function answerQ(btn){
-  if(quiz.answered) return;
-  quiz.answered = true;
-  stopTimer();
-  var q = quiz.qs[quiz.idx];
-  var right = q.d.full;
-  var chosen = btn ? btn.getAttribute("data-val") : null;
-  var ok = chosen === right;
-  if(ok) quiz.score++;
-  quiz.answers.push({d:q.d, chosen:chosen, ok:ok});
+function selectQ(btn){
+  if(quiz.submitted) return;
+  /* শুধু উত্তর বেছে রাখা হয় — ঠিক-ভুল এখন দেখানো হয় না, বদলানো যায় */
+  quiz.selections[quiz.idx] = btn.getAttribute("data-val");
   var opts = document.querySelectorAll("#qOpts .opt");
   for(var k=0;k<opts.length;k++){
-    opts[k].disabled = true;
-    var v = opts[k].getAttribute("data-val");
-    if(v === right){
-      opts[k].classList.add("right");
-      opts[k].querySelector(".tick").textContent = "✓";
-    } else if(btn && opts[k] === btn){
-      opts[k].classList.add("wrong");
-      opts[k].querySelector(".tick").textContent = "✗";
-    }
+    var isSel = opts[k] === btn;
+    opts[k].classList.toggle("sel", isSel);
+    opts[k].setAttribute("aria-pressed", isSel);
+    opts[k].querySelector(".tick").textContent = isSel ? "✓" : "";
   }
-  var msg = qEl("qMsg");
-  if(ok){
-    msg.textContent = "✅ ঠিক হয়েছে! " + q.d.bn;
-    msg.className = "qmsg ok";
-  } else if(chosen === null){
-    msg.textContent = "⏰ সময় শেষ! সঠিক উত্তর: " + right + " — " + q.d.bn;
-    msg.className = "qmsg no";
-  } else {
-    msg.textContent = "❌ হয়নি। সঠিক উত্তর: " + right + " — " + q.d.bn;
-    msg.className = "qmsg no";
-  }
-  qEl("qScore").textContent = "স্কোর: " + bnNum(quiz.score) + "/" + bnNum(quiz.idx+1);
-  qEl("qBarFill").style.width = Math.round((quiz.idx+1) / quiz.qs.length * 100) + "%";
-  var next = qEl("qNext");
-  next.textContent = quiz.idx+1 < quiz.qs.length ? "পরের প্রশ্ন →" : "🏁 ফলাফল দেখো";
-  next.style.display = "";
-  next.focus();
+  qEl("qScore").textContent = "উত্তর দিয়েছ: " + bnNum(answeredCount()) + "/" + bnNum(quiz.qs.length);
+  qEl("qBarFill").style.width = Math.round(answeredCount() / quiz.qs.length * 100) + "%";
 }
 
 function sendResult(pct){
-  if(!RESULT_ENDPOINT) return; /* URL বসানো আছে — quiz শেষে result Google Sheet-এ যাবে */
+  if(!RESULT_ENDPOINT) return;
   try{
     fetch(RESULT_ENDPOINT, {
       method:"POST", mode:"no-cors",
@@ -2457,31 +2378,34 @@ function showResult(){
   var district = qEl("qDistrict").value.trim();
   qEl("qSub").textContent = verdict + " · " + quiz.catLabel + " থেকে " + bnNum(quiz.qs.length) + "টি প্রশ্ন" + (district ? " · জেলা: " + district : "");
   qEl("qOpts").innerHTML = "";
-  qEl("qMsg").textContent = ""; qEl("qMsg").className = "qmsg";
+  qEl("qMsg").textContent = quiz.autoSubmitted ? "⏰ সময় শেষ — পরীক্ষা সাবমিট হয়ে গেছে।" : "";
+  qEl("qMsg").className = "qmsg";
+  qEl("qPrev").style.display = "none";
   qEl("qNext").style.display = "none";
+  qEl("qSubmit").style.display = "none";
   qEl("qRestart").style.display = "";
   qEl("qSettings").style.display = "";
-  var wrong = quiz.answers.filter(function(a){ return !a.ok; });
   var rev = qEl("qReview");
-  if(wrong.length){
-    rev.innerHTML = "<h4>❌ যেগুলো ভুল হয়েছে (" + bnNum(wrong.length) + "টি) — রিভিউ করে নাও</h4>" +
-      wrong.map(function(a){
-        return '<div class="rev"><b>' + esc(a.d.abbr) + '</b> — ' + esc(a.d.bn) + '<br>' +
-          '<span class="yours">তোমার উত্তর: ' + (a.chosen ? esc(a.chosen) : "সময় শেষ, উত্তর দাওনি") + '</span><br>' +
-          '<span class="correct">✓ সঠিক উত্তর: ' + esc(a.d.full) + '</span></div>';
-      }).join("");
-  } else {
-    rev.innerHTML = "<h4>🎉 একটাও ভুল হয়নি — সবগুলো ঠিক!</h4>";
-  }
+  rev.innerHTML = "<h4>" + (quiz.score === quiz.qs.length
+      ? "🎉 একটাও ভুল হয়নি — সবগুলো ঠিক!"
+      : "📋 উত্তর রিভিউ — ঠিক " + bnNum(quiz.score) + "টি, ভুল/বাদ " + bnNum(quiz.qs.length - quiz.score) + "টি") + "</h4>" +
+    quiz.answers.map(function(a,i){
+      if(a.ok){
+        return '<div class="rev"><b>' + bnNum(i+1) + '. ' + esc(a.d.abbr) + '</b> — ' + esc(a.d.bn) + '<br>' +
+          '<span class="correct">✓ তোমার উত্তর ঠিক: ' + esc(a.chosen) + '</span></div>';
+      }
+      return '<div class="rev"><b>' + bnNum(i+1) + '. ' + esc(a.d.abbr) + '</b> — ' + esc(a.d.bn) + '<br>' +
+        '<span class="yours">✗ তোমার উত্তর: ' + (a.chosen ? esc(a.chosen) : "উত্তর দাওনি") + '</span><br>' +
+        '<span class="correct">✓ সঠিক উত্তর: ' + esc(a.d.full) + '</span></div>';
+    }).join("");
   rev.style.display = "block";
-  sendResult(pct);
+  if(!quiz.sent){ quiz.sent = true; sendResult(pct); }
   qEl("quiz").scrollIntoView({behavior:"smooth", block:"start"});
 }
 
 qEl("quizBtn").addEventListener("click", openQuizSetup);
 qEl("heroQuizBtn").addEventListener("click", openQuizSetup);
 qEl("qCount").addEventListener("change", updateTimerHelp);
-qEl("qTimerSel").addEventListener("change", updateTimerHelp);
 updateTimerHelp();
 qEl("qStart").addEventListener("click", startQuiz);
 qEl("qRestart").addEventListener("click", startQuiz);
@@ -2490,10 +2414,13 @@ qEl("qClose").addEventListener("click", function(){
   stopTimer();
   qEl("quiz").classList.remove("open");
 });
-qEl("qNext").addEventListener("click", function(){
-  if(quiz.idx+1 < quiz.qs.length){ quiz.idx++; showQ(); return; }
-  showResult();
+qEl("qPrev").addEventListener("click", function(){
+  if(quiz.idx > 0){ quiz.idx--; showQ(); }
 });
+qEl("qNext").addEventListener("click", function(){
+  if(quiz.idx+1 < quiz.qs.length){ quiz.idx++; showQ(); }
+});
+qEl("qSubmit").addEventListener("click", function(){ submitQuiz(false); });
 ["qName","qContact","qDistrict"].forEach(function(id){
   qEl(id).addEventListener("input", function(){
     this.classList.remove("bad");
@@ -2503,22 +2430,6 @@ qEl("qNext").addEventListener("click", function(){
     this.classList.remove("bad");
     qEl("qErr").style.display = "none";
   });
-});
-var copyBtn = qEl("copyScriptBtn");
-if(copyBtn) copyBtn.addEventListener("click", function(){
-  var code = qEl("appsScriptCode").textContent;
-  function done(){ qEl("copyMsg").textContent = "✅ কপি হয়েছে!"; }
-  if(navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(code).then(done, function(){ fallback(); });
-  } else fallback();
-  function fallback(){
-    var ta = document.createElement("textarea");
-    ta.value = code; document.body.appendChild(ta);
-    ta.select();
-    try{ document.execCommand("copy"); done(); }
-    catch(e){ qEl("copyMsg").textContent = "কোডটা চেপে ধরে নিজে কপি করে নাও।"; }
-    document.body.removeChild(ta);
-  }
 });
 
 /* ---------- Init ---------- */
