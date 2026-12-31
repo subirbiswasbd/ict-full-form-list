@@ -318,7 +318,7 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
       <div class="stat"><b id="statStar">—</b><small>⭐ বারবার আসে</small></div>
       <div class="stat"><b id="statCat">—</b><small>ক্যাটাগরি</small></div>
     </div>
-    <button class="hero-cta" id="heroQuizBtn">📝 MCQ পরীক্ষা দাও <small>১০–১০০ প্রশ্ন</small></button>
+    <button class="hero-cta" id="heroQuizBtn">📝 MCQ পরীক্ষা দাও <small>১–১০০ প্রশ্ন</small></button>
   </div>
 </header>
 
@@ -342,7 +342,7 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
   <section class="how">
     <div><span class="ic">⭐</span><b>আগে তারা-চিহ্নিতগুলো পড়ো</b><p>⭐ দেওয়া টার্মগুলো BCS, ব্যাংক, প্রাইমারি ও পল্লী বিদ্যুতের পরীক্ষায় সবচেয়ে বেশি আসে। সময় কম থাকলে শুধু এগুলোই শেষ করো।</p></div>
     <div><span class="ic">🙈</span><b>অনুশীলন মোডে নিজেকে যাচাই করো</b><p>অনুশীলন মোড চালু করলে উত্তর ঢাকা থাকবে। মনে মনে বলো, তারপর কার্ডে চাপ দিলেই উত্তর দেখা যাবে।</p></div>
-    <div><span class="ic">📝</span><b>MCQ পরীক্ষা দাও</b><p>১০ থেকে সর্বোচ্চ ১০০টি পর্যন্ত প্রশ্ন বেছে নাও (১০টি করে বাড়িয়ে: ১০, ২০, ৩০ … ১০০) — সব টার্ম, শুধু HSC ICT, নাকি ⭐ গুরুত্বপূর্ণগুলো থেকে। প্রতি প্রশ্নে ১ মিনিট করে সময় থাকবে; উত্তর বেছে-বদলে শেষে একবারে সাবমিট করলে স্কোর ও ঠিক-ভুল রিভিউসহ দেখতে পাবে।</p></div>
+    <div><span class="ic">📝</span><b>MCQ পরীক্ষা দাও</b><p>১টি থেকে সর্বোচ্চ ১০০টি পর্যন্ত যেকোনো সংখ্যার প্রশ্ন বেছে নাও (১, ২, ৩, ৪ … ১০০) — সব টার্ম, শুধু HSC ICT, নাকি ⭐ গুরুত্বপূর্ণগুলো থেকে। প্রতি প্রশ্নে ১ মিনিট করে সময় থাকবে; উত্তর বেছে-বদলে শেষে একবারে সাবমিট করলে স্কোর ও ঠিক-ভুল রিভিউসহ দেখতে পাবে।</p></div>
   </section>
 
   <section class="quiz" id="quiz" aria-live="polite">
@@ -357,17 +357,8 @@ footer{color:var(--muted);font-size:14px;text-align:center;padding:18px 16px 34p
       <p class="qsub" style="margin:12px 0 0">পরীক্ষা শুরুর আগে <b>নাম</b>, <b>ইমেইল অথবা মোবাইল নম্বর</b> (যেকোনো একটি) আর <b>তোমার জেলা</b> দিতেই হবে — এগুলো ছাড়া পরীক্ষা শুরু হবে না। তারপর প্রশ্নের সংখ্যা আর ক্যাটাগরি বেছে নাও। সব প্রশ্নের উত্তর বেছে শেষে একবারে <b>সাবমিট</b> করো — সাবমিটের আগে যেকোনো উত্তর বদলাতে পারবে, আর সাবমিটের পরই স্কোর ও ঠিক-ভুল দেখতে পাবে।</p>
       <div class="qsetup">
         <label>কয়টি প্রশ্ন?
-          <select id="qCount">
+          <select id="qCount" aria-label="কয়টি প্রশ্ন? ১ থেকে ১০০ পর্যন্ত">
             <option value="10" selected>১০টি প্রশ্ন</option>
-            <option value="20">২০টি প্রশ্ন</option>
-            <option value="30">৩০টি প্রশ্ন</option>
-            <option value="40">৪০টি প্রশ্ন</option>
-            <option value="50">৫০টি প্রশ্ন</option>
-            <option value="60">৬০টি প্রশ্ন</option>
-            <option value="70">৭০টি প্রশ্ন</option>
-            <option value="80">৮০টি প্রশ্ন</option>
-            <option value="90">৯০টি প্রশ্ন</option>
-            <option value="100">১০০টি প্রশ্ন (সর্বোচ্চ)</option>
           </select>
           <small class="qhelp" id="qTimerHelp">১০টি প্রশ্নে সময় ১০ মিনিট (প্রতি প্রশ্নে ১ মিনিট)।</small>
         </label>
@@ -2177,12 +2168,25 @@ function shuffle(arr){
 function qEl(id){ return document.getElementById(id); }
 function stopTimer(){ if(quiz.timerId){ clearInterval(quiz.timerId); quiz.timerId = null; } }
 function fmtTime(s){ return bnNum(Math.floor(s/60))+":"+bnNum(("0"+(s%60)).slice(-2)); }
+/* প্রশ্নের সংখ্যা: ১টি, ২টি, ৩টি … সর্বোচ্চ ১০০টি — যেকোনো সংখ্যা বেছে নেওয়া যাবে */
+function populateQCount(){
+  var sel = qEl("qCount"); if(!sel) return;
+  var current = parseInt(sel.value, 10) || 10;
+  sel.innerHTML = "";
+  for(var i=1;i<=100;i++){
+    var opt = document.createElement("option");
+    opt.value = i;
+    opt.textContent = bnNum(i) + "টি প্রশ্ন" + (i===100 ? " (সর্বোচ্চ)" : "");
+    if(i===current) opt.selected = true;
+    sel.appendChild(opt);
+  }
+}
 /* প্রতি প্রশ্নে ১ মিনিট: ৩০টি প্রশ্নে ৩০ মিনিট, ২৫টি প্রশ্নে ২৫ মিনিট */
 function updateTimerHelp(){
   var help = qEl("qTimerHelp"); if(!help) return;
-  var count = Math.min(100, parseInt(qEl("qCount").value, 10) || 10);
+  var count = Math.min(100, Math.max(1, parseInt(qEl("qCount").value, 10) || 10));
   help.textContent = bnNum(count) + "টি প্রশ্নে সময় " + bnNum(count) +
-    " মিনিট (প্রতি প্রশ্নে ১ মিনিট)।";
+    " মিনিট (প্রতি প্রশ্নে ১ মিনিট)। ১ থেকে ১০০ পর্যন্ত যেকোনো সংখ্যা বেছে নিতে পারবে।";
 }
 
 function openQuizSetup(){
@@ -2233,7 +2237,7 @@ function checkEntry(){
 }
 function startQuiz(){
   if(!checkEntry()) return;
-  var count = Math.min(100, Math.max(10, parseInt(qEl("qCount").value, 10) || 10)); /* সর্বোচ্চ ১০০টি প্রশ্ন */
+  var count = Math.min(100, Math.max(1, parseInt(qEl("qCount").value, 10) || 10)); /* ১ থেকে সর্বোচ্চ ১০০টি প্রশ্ন */
   var cat = qEl("qCat").value;
   var pool;
   if(cat === "hsc"){ pool = DATA.filter(isHSC); quiz.catLabel = "🎓 HSC ICT"; }
@@ -2405,6 +2409,7 @@ function showResult(){
 
 qEl("quizBtn").addEventListener("click", openQuizSetup);
 qEl("heroQuizBtn").addEventListener("click", openQuizSetup);
+populateQCount();
 qEl("qCount").addEventListener("change", updateTimerHelp);
 updateTimerHelp();
 qEl("qStart").addEventListener("click", startQuiz);
