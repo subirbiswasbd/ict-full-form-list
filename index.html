@@ -97,7 +97,7 @@ function loadUserStats(){
     qEl("stBars").innerHTML=days.map(function(v){return '<div class="bar" style="height:'+Math.max(4,Math.round(v/max*82))+'%"><i>'+bnNum(v)+'</i></div>';}).join("");
   }).catch(function(){});
 }
-loadUserStats();
+document.addEventListener("DOMContentLoaded",loadUserStats);
 </script>
 <!-- Favicon: আলাদা ফাইল (assets/) — ICT লোগো, SUBIRBISWASBD
      GitHub Pages-এ index.html-এর সঙ্গে assets/favicon.svg, assets/favicon-192.png,
