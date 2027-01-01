@@ -3062,7 +3062,7 @@ document.getElementById("dlBtn").addEventListener("click", function(){
 /* ---------- MCQ পরীক্ষা (Quiz) ---------- */
 var RESULT_ENDPOINT = "https://script.google.com/macros/s/AKfycbwMJz29ZQmqn15gplfqqUt-Qfgvb1KtCvC4t6JSNJCgtWiAr0-UvUiY_yTVt2zw6JY/exec";
 
-var quiz = {qs:[], idx:0, score:0, selections:[], answers:[], submitted:false, autoSubmitted:false, sent:false, timerId:null, timeLeft:0, catLabel:""};
+var quiz = {qs:[], idx:0, score:0, selections:[], answers:[], submitted:false, autoSubmitted:false, sent:false, timerId:null, timeLeft:0, catLabel:"", attemptId:"", startedAt:0, durationSeconds:0};
 function shuffle(arr){
   var a = arr.slice();
   for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; }
@@ -3223,6 +3223,8 @@ function beginQuiz(picked, label){
   quiz.idx = 0; quiz.score = 0; quiz.answers = [];
   quiz.selections = quiz.qs.map(function(){ return null; });
   quiz.submitted = false; quiz.autoSubmitted = false; quiz.sent = false;
+  quiz.attemptId = "ICT-" + Date.now().toString(36).toUpperCase() + "-" + Math.random().toString(36).slice(2,8).toUpperCase();
+  quiz.startedAt = Date.now(); quiz.durationSeconds = 0;
   stopTimer();
   quiz.timeLeft = quiz.qs.length * 60; /* প্রতি প্রশ্নে ১ মিনিট */
   qEl("quiz").classList.add("open");
@@ -3305,6 +3307,7 @@ function answeredCount(){
 function submitQuiz(auto){
   if(quiz.submitted || !quiz.qs.length) return;
   quiz.submitted = true;
+  quiz.durationSeconds = Math.max(0, Math.round((Date.now()-quiz.startedAt)/1000));
   quiz.autoSubmitted = !!auto;
   stopTimer();
   quiz.score = 0;
@@ -3423,35 +3426,20 @@ function fetchIpInfo(){
 }
 
 function sendResult(pct){
-  if(!RESULT_ENDPOINT) return;
-  var payload = {
-    time: new Date().toISOString(),
-    name: qEl("qName").value.trim(),
-    contact: qEl("qContact").value.trim(),
-    score: pct + "%",
-    total: quiz.qs.length,
-    category: quiz.catLabel,
-    correct: quiz.score,
-    district: qEl("qDistrict").value.trim()
-  };
+  if(!RESULT_ENDPOINT || quiz.sent) return;
+  quiz.sent = true;
+  var correct=0, wrong=0, unanswered=0;
+  var answers = quiz.answers.map(function(a){
+    var status = !a.chosen ? "unanswered" : (a.ok ? "correct" : "wrong");
+    if(status==="correct") correct++; else if(status==="wrong") wrong++; else unanswered++;
+    return {question:a.d.abbr+"-এর পূর্ণরূপ কোনটি?", studentAnswer:a.chosen||"", correctAnswer:a.d.full, status:status};
+  });
+  var payload = {attemptId:quiz.attemptId, time:new Date().toISOString(), name:qEl("qName").value.trim(), contact:qEl("qContact").value.trim(), score:pct+"%", percentage:pct, total:quiz.qs.length, category:quiz.catLabel, correct:correct, wrong:wrong, unanswered:unanswered, durationSeconds:quiz.durationSeconds, district:qEl("qDistrict").value.trim(), answers:answers};
   var info = clientInfo();
-  Object.keys(info).forEach(function(k){ payload[k] = info[k]; });
-  payload.ip = ""; payload.country = ""; payload.region = ""; payload.city = "";
-  function post(){
-    try{
-      fetch(RESULT_ENDPOINT, {
-        method:"POST", mode:"no-cors",
-        headers:{"Content-Type":"text/plain"},
-        body:JSON.stringify(payload)
-      });
-    }catch(e){}
-  }
-  /* IP তথ্য এলে যোগ করে পাঠাও; না এলে ফাঁকা রেখেই পাঠাও */
-  fetchIpInfo().then(function(geo){
-    payload.ip = geo.ip; payload.country = geo.country;
-    payload.region = geo.region; payload.city = geo.city;
-    post();
-  }, post);
+  Object.keys(info).forEach(function(k){ payload[k]=info[k]; });
+  payload.ip=""; payload.country=""; payload.region=""; payload.city="";
+  function post(){ try{ fetch(RESULT_ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(payload)}); }catch(e){} }
+  fetchIpInfo().then(function(geo){ payload.ip=geo.ip; payload.country=geo.country; payload.region=geo.region; payload.city=geo.city; post(); }, post);
 }
 
 function showResult(){
