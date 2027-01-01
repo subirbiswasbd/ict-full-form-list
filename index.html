@@ -364,7 +364,7 @@ a.pdf-ic:hover{border-color:var(--amber);background:rgba(232,163,23,.18)}
 .qbar{height:9px;background:var(--surface2);border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:14px}
 .qbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--amber));border-radius:999px;transition:width .3s}
 @media (prefers-reduced-motion:reduce){.qbar i{transition:none}}
-.qtimer{background:var(--amber-soft);color:#8a5f04;font-weight:700;padding:3px 12px;border-radius:999px;font-size:14px;display:none}
+.qtimer{background:var(--amber-soft);color:#8a5f04;font-weight:800;padding:5px 14px;border-radius:999px;font-size:15px;display:inline-flex;align-items:center}
 @media (prefers-color-scheme:dark){.qtimer{color:var(--amber)}}
 .qtimer.low{background:#fdecea;color:var(--red)}
 .opt .tick{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;flex:none;
@@ -703,7 +703,7 @@ img,audio,video{max-width:100%}
   <section class="quiz" id="quiz" aria-live="polite">
     <div class="qhead"><b id="qTitle">📝 MCQ পরীক্ষা</b>
       <span style="display:inline-flex;gap:8px;flex-wrap:wrap">
-        <span class="qtimer" id="qTimer">⏱️ ১০:০০</span>
+        <span class="qtimer" id="qTimer">⏱️ প্রতি প্রশ্নে ১ মিনিট</span>
         <span class="score" id="qScore">স্কোর: ০/০</span>
       </span>
     </div>
