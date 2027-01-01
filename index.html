@@ -84,6 +84,20 @@
     }
   ]
 }
+
+function loadUserStats(){
+  if(!RESULT_ENDPOINT) return;
+  fetch(RESULT_ENDPOINT+"?stats=1").then(function(r){return r.json();}).then(function(d){
+    qEl("stToday").textContent=bnNum(d.today||0);
+    qEl("stWeek").textContent=bnNum(d.week||0);
+    qEl("stMonth").textContent=bnNum(d.month||0);
+    qEl("stYear").textContent=bnNum(d.year||0);
+    qEl("stTotal").textContent=bnNum(d.total||0);
+    var days=d.days||[], max=Math.max.apply(null,days.concat([1]));
+    qEl("stBars").innerHTML=days.map(function(v){return '<div class="bar" style="height:'+Math.max(4,Math.round(v/max*82))+'%"><i>'+bnNum(v)+'</i></div>';}).join("");
+  }).catch(function(){});
+}
+loadUserStats();
 </script>
 <!-- Favicon: আলাদা ফাইল (assets/) — ICT লোগো, SUBIRBISWASBD
      GitHub Pages-এ index.html-এর সঙ্গে assets/favicon.svg, assets/favicon-192.png,
@@ -518,6 +532,18 @@ img,audio,video{max-width:100%}
   .card:hover,.exams button:active,.hero-cta:active{transform:none}
 }
 @media print{.voice-btn,.voice-transcript{display:none!important}}
+
+.userstats{margin:18px 0;padding:20px;border-radius:24px;background:linear-gradient(135deg,#0f766e,#2563eb);color:#fff;box-shadow:0 18px 40px rgba(15,118,110,.25)}
+.userstats h2{margin:0 0 4px;font-size:clamp(20px,4vw,28px)}
+.userstats p{margin:0 0 16px;opacity:.9}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.statcard{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:18px;padding:16px;text-align:center;backdrop-filter:blur(6px)}
+.statcard b{display:block;font-size:34px;line-height:1.1}
+.statcard span{opacity:.92}
+.bars{display:flex;align-items:flex-end;gap:6px;height:130px;margin-top:18px;padding:12px;background:rgba(255,255,255,.14);border-radius:18px}
+.bar{flex:1;min-width:8px;background:linear-gradient(180deg,#fde68a,#f59e0b);border-radius:8px 8px 3px 3px;position:relative}
+.bar i{position:absolute;left:50%;transform:translateX(-50%);top:-22px;font-style:normal;font-weight:700;font-size:12px}
+@media(max-width:560px){.statgrid{grid-template-columns:repeat(2,1fr)}.statcard:last-child{grid-column:span 2}.bars{gap:3px;height:105px}}
 </style>
 </head>
 <body>
@@ -658,6 +684,20 @@ img,audio,video{max-width:100%}
     <div><span class="ic">⭐</span><b>আগে তারা-চিহ্নিতগুলো পড়ো</b><p>⭐ দেওয়া টার্মগুলো BCS, ব্যাংক, প্রাইমারি ও পল্লী বিদ্যুতের পরীক্ষায় সবচেয়ে বেশি আসে। সময় কম থাকলে শুধু এগুলোই শেষ করো।</p></div>
     <div><span class="ic">🙈</span><b>অনুশীলন মোডে নিজেকে যাচাই করো</b><p>অনুশীলন মোড চালু করলে উত্তর ঢাকা থাকবে। মনে মনে বলো, তারপর কার্ডে চাপ দিলেই উত্তর দেখা যাবে।</p></div>
     <div><span class="ic">📝</span><b>নিজের ক্লাস অনুযায়ী MCQ পরীক্ষা দাও</b><p>১ম শ্রেণি থেকে ১২শ শ্রেণি, SSC, HSC আর অনার্স ICT — নিজের স্তর বেছে নিয়ে ১টি থেকে সর্বোচ্চ ১০০টি পর্যন্ত যেকোনো সংখ্যার প্রশ্নে পরীক্ষা দাও। চাইলে ⭐ গুরুত্বপূর্ণ টার্ম, সব টার্ম কিংবা যেকোনো ক্যাটাগরি (হার্ডওয়্যার, ব্যাংক, মোবাইল, সাইবার নিরাপত্তা…) থেকেও দিতে পারবে। প্রতি প্রশ্নে ১ মিনিট সময়; সাবমিটের পর স্কোর আর ঠিক-ভুল রিভিউ দেখতে পাবে।</p></div>
+  </section>
+
+
+  <section class="userstats" id="userStats">
+    <h2>👥 নতুন ব্যবহারকারীর হিসাব</h2>
+    <p>প্রথমবার পরীক্ষা দেওয়া শিক্ষার্থীদের সংখ্যা</p>
+    <div class="statgrid">
+      <div class="statcard"><b id="stToday">…</b><span>আজ</span></div>
+      <div class="statcard"><b id="stWeek">…</b><span>এই সপ্তাহে</span></div>
+      <div class="statcard"><b id="stMonth">…</b><span>এই মাসে</span></div>
+      <div class="statcard"><b id="stYear">…</b><span>এই বছরে</span></div>
+      <div class="statcard"><b id="stTotal">…</b><span>সব মিলিয়ে</span></div>
+    </div>
+    <div class="bars" id="stBars" aria-label="শেষ ১৪ দিনে নতুন ব্যবহারকারী"></div>
   </section>
 
   <section class="quiz" id="quiz" aria-live="polite">
