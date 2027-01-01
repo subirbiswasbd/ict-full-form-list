@@ -87,7 +87,7 @@
 
 function loadUserStats(){
   if(!RESULT_ENDPOINT) return;
-  fetch(RESULT_ENDPOINT+"?stats=1").then(function(r){return r.json();}).then(function(d){
+  window.__statsCb=function(d){
     qEl("stToday").textContent=bnNum(d.today||0);
     qEl("stWeek").textContent=bnNum(d.week||0);
     qEl("stMonth").textContent=bnNum(d.month||0);
@@ -95,7 +95,8 @@ function loadUserStats(){
     qEl("stTotal").textContent=bnNum(d.total||0);
     var days=d.days||[], max=Math.max.apply(null,days.concat([1]));
     qEl("stBars").innerHTML=days.map(function(v){return '<div class="bar" style="height:'+Math.max(4,Math.round(v/max*82))+'%"><i>'+bnNum(v)+'</i></div>';}).join("");
-  }).catch(function(){});
+  };
+  var sc=document.createElement("script");sc.src=RESULT_ENDPOINT+"?stats=1&callback=__statsCb";document.body.appendChild(sc);
 }
 document.addEventListener("DOMContentLoaded",loadUserStats);
 </script>
